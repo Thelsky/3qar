@@ -301,11 +301,15 @@
         /* Page Content */
         .page {
             display: none;
-            animation: luxuryFadeIn 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+            opacity: 0;
+            transition: opacity 0.3s ease;
         }
 
         .page.active {
-            display: block;
+            display: block !important;
+            opacity: 1 !important;
+            position: relative;
+            z-index: 1;
         }
 
         @keyframes fadeIn {
@@ -2794,15 +2798,13 @@
         // Navigation
         function showPage(pageId) {
             console.log('🔍 Attempting to show page:', pageId);
-            // Hide the home page when navigating to other pages
-            if (pageId !== 'home' && document.getElementById('home')) {
-                document.getElementById('home').classList.remove('active');
-            }
+
             // Hide all pages
             document.querySelectorAll('.page').forEach(page => {
                 page.classList.remove('active');
+                page.style.display = 'none';
             });
-            
+
             // Show selected page
             const targetPage = document.getElementById(pageId);
             if (!targetPage) {
@@ -2810,28 +2812,28 @@
                 alert('خطأ: الصفحة غير موجودة - ' + pageId);
                 return;
             }
-            
-            targetPage.classList.add('active');
+
+            // Show the target page
+            targetPage.style.display = 'block';
+            // Small delay to ensure display:block is applied before adding active class
+            setTimeout(() => {
+                targetPage.classList.add('active');
+            }, 10);
+
             console.log('✅ Page shown successfully:', pageId);
-            
-            // Reset list-property page to show user type selection
+
+            // Reset specific pages if needed
             if (pageId === 'list-property') {
                 resetPropertyPage();
-            }
-
-            // Reset request-property page to show user type selection
-            if (pageId === 'request-property') {
+            } else if (pageId === 'request-property') {
                 resetPropertyPageRP();
-            }
-
-            // Reset promo_prop page to show user type selection
-            if (pageId === 'promo_prop') {
+            } else if (pageId === 'promo_prop') {
                 resetPropertyPagePP();
             }
-            
+
             // Scroll to top
             window.scrollTo(0, 0);
-            
+
             // Close mobile menu if open
             const navMenu = document.getElementById('navMenu');
             if (navMenu) {
