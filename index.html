@@ -1,0 +1,3663 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عبدالإله المانع - منصة عقارية متكاملة</title>
+    <style>
+        /* Mobile Page View - No Frame */
+        body {
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            min-height: 100vh;
+            font-family: 'Tajawal', sans-serif;
+            direction: rtl;
+        }
+
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap');
+
+        :root {
+            --gold: #D4AF37;
+            --rich-gold: #FFD700;
+            --dark-gold: #B8960F;
+            --black: #1a1a1a;
+            --gray: #f5f5f5;
+            --white: #ffffff;
+            --text-dark: #333;
+            --text-light: #666;
+        }
+
+        #website-content {
+            font-family: 'Tajawal', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--gray);
+            color: var(--text-dark);
+            line-height: 1.6;
+            position: relative;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* Luxury Background Pattern */
+        #website-content::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(212, 175, 55, 0.03) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+            animation: subtleFloat 20s ease-in-out infinite;
+        }
+
+        @keyframes subtleFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        /* Luxury Shimmer Effect */
+        @keyframes luxuryShimmer {
+            0% { background-position: -1000px 0; }
+            100% { background-position: 1000px 0; }
+        }
+
+        /* Header & Navigation */
+        .header {
+            background: linear-gradient(135deg, var(--black) 0%, #2a2a2a 100%);
+            color: var(--white);
+            padding: 0.5rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.3), 0 0 10px rgba(212, 175, 55, 0.1);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 0.75rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding-top: 0.3rem;
+        }
+
+        .logo {
+            width: 30px;
+            height: 30px;
+            object-fit: contain;
+            transition: all 0.4s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05) rotate(5deg);
+        }
+
+        .brand-name {
+            font-size: 0.9rem;
+            font-weight: bold;
+            color: var(--gold);
+            letter-spacing: 0.3px;
+            white-space: nowrap;
+        }
+
+        .nav-menu {
+            display: none;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            color: var(--white);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            font-weight: 500;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-menu a::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold), var(--rich-gold));
+            transform: translateX(-50%);
+            transition: width 0.4s ease;
+        }
+
+        .nav-menu a:hover {
+            background-color: rgba(212, 175, 55, 0.1);
+            color: var(--gold);
+            transform: translateY(-2px);
+        }
+
+        .nav-menu a:hover::before {
+            width: 80%;
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: block;
+            background: var(--gold);
+            border: none;
+            color: var(--black);
+            padding: 0.4rem 0.8rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-top: 0.3rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--black) 0%, #3a3a3a 100%);
+            color: var(--white);
+            padding: 1.5rem 1rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, transparent 70%);
+            animation: rotateBackground 30s linear infinite;
+        }
+
+        @keyframes rotateBackground {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 1.5rem;
+            margin-bottom: 0.6rem;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--rich-gold) 50%, var(--gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            background-size: 200% auto;
+            animation: luxuryShimmer 4s linear infinite;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            line-height: 1.2;
+            white-space: nowrap;
+        }
+
+        .hero p {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            color: var(--white);
+            font-weight: 300;
+            letter-spacing: 0.3px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 0.6rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            flex-direction: column;
+            padding: 0 1rem;
+        }
+
+        .btn {
+            padding: 0.75rem 1.2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-decoration: none;
+            display: inline-block;
+            position: relative;
+            overflow: hidden;
+            letter-spacing: 0.3px;
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold) 0%, var(--rich-gold) 100%);
+            color: var(--black);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--gold);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+        }
+
+        .btn-secondary:hover {
+            background: var(--gold);
+            color: var(--black);
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0.75rem;
+        }
+
+        /* Page Content */
+        .page {
+            display: none;
+            animation: luxuryFadeIn 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes luxuryFadeIn {
+            from { 
+                opacity: 0; 
+                transform: translateY(40px) scale(0.98);
+                filter: blur(5px);
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0) scale(1);
+                filter: blur(0);
+            }
+        }
+
+        /* Cards */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.2rem;
+            margin: 1.5rem 0;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 12px;
+            padding: 1.2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08), 0 0 1px rgba(212, 175, 55, 0.2);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, transparent 100%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .card:hover::before {
+            opacity: 1;
+        }
+
+        .card:hover {
+            transform: translateY(-5px) scale(1.01);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2), 0 0 10px rgba(212, 175, 55, 0.1);
+            border-color: var(--gold);
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            transition: all 0.4s ease;
+        }
+
+        .card:hover .card-icon {
+            transform: scale(1.05) rotate(5deg);
+        }
+
+        .card h3 {
+            color: var(--black);
+            margin-bottom: 0.8rem;
+            font-size: 1.2rem;
+            font-weight: 700;
+            position: relative;
+        }
+
+        .card h3::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            right: 0;
+            width: 40px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold), var(--rich-gold));
+            transition: width 0.4s ease;
+        }
+
+        .card:hover h3::after {
+            width: 100%;
+        }
+
+        .card p {
+            color: var(--text-light);
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        /* Forms */
+        .form-container {
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 15px;
+            padding: 1.2rem;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1), 0 0 1px rgba(212, 175, 55, 0.3);
+            max-width: 800px;
+            margin: 1.2rem auto;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--black);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--gold);
+            outline: none;
+            box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.15), 0 5px 20px rgba(212, 175, 55, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Region headers in red */
+        optgroup {
+            color: #ff0000;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        optgroup option {
+            color: #333;
+            font-weight: normal;
+        }
+
+        /* Custom Autocomplete Dropdown */
+        .autocomplete-container {
+            position: relative;
+            width: 100%;
+        }
+
+        .autocomplete-items {
+            position: absolute;
+            border: 2px solid var(--gold);
+            border-top: none;
+            z-index: 99;
+            top: 100%;
+            left: 0;
+            right: 0;
+            max-height: 200px;
+            overflow-y: auto;
+            background: white;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .autocomplete-items div {
+            padding: 0.75rem;
+            cursor: pointer;
+            background-color: #fff;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 0.9rem;
+            direction: rtl;
+        }
+
+        .autocomplete-items div:hover {
+            background-color: rgba(212, 175, 55, 0.1);
+        }
+
+        .autocomplete-active {
+            background-color: rgba(212, 175, 55, 0.2) !important;
+            color: var(--gold);
+            font-weight: bold;
+        }
+
+        .autocomplete-items div strong {
+            color: var(--gold);
+            font-weight: bold;
+        }
+
+        .autocomplete-items div small {
+            color: var(--text-light);
+            font-size: 0.8rem;
+            display: block;
+            margin-top: 0.2rem;
+        }
+
+        .checkbox-group {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.8rem;
+            margin-top: 0.5rem;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 0.8rem;
+            background: rgba(255, 255, 255, 0.8);
+            border: 2px solid rgba(212, 175, 55, 0.2);
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .checkbox-item:hover {
+            background: rgba(255, 255, 255, 1);
+            border-color: var(--gold);
+            transform: translateX(-3px);
+            box-shadow: 0 3px 10px rgba(212, 175, 55, 0.2);
+        }
+
+        .checkbox-item input[type="checkbox"],
+        .checkbox-item input[type="radio"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            accent-color: var(--gold);
+        }
+
+        .checkbox-item label {
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text-dark);
+            margin: 0;
+            flex: 1;
+        }
+
+        .checkbox-item input:checked + label {
+            color: var(--gold);
+            font-weight: 700;
+        }
+
+        /* Compact Property Type Grid */
+        .property-type-group {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .property-type-group .checkbox-item {
+            padding: 0.4rem 0.5rem;
+            gap: 0.4rem;
+            border-radius: 8px;
+        }
+
+        .property-type-group .checkbox-item label {
+            font-size: 0.75rem;
+            white-space: nowrap;
+        }
+
+        .property-type-group .checkbox-item input[type="checkbox"],
+        .property-type-group .checkbox-item input[type="radio"] {
+            width: 15px;
+            height: 15px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        /* Section Headers */
+        .section-header {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding: 0 0.75rem;
+        }
+
+        .section-header h2 {
+            font-size: 1.6rem;
+            background: linear-gradient(135deg, var(--black) 0%, var(--gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.6rem;
+            font-weight: 900;
+            letter-spacing: 0.4px;
+            line-height: 1.3;
+        }
+
+        .section-header p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            font-weight: 300;
+            line-height: 1.5;
+        }
+
+        .section-divider {
+            width: 120px;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            margin: 1.5rem auto;
+            position: relative;
+        }
+
+        .section-divider::before,
+        .section-divider::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 8px;
+            height: 8px;
+            background: var(--gold);
+            border-radius: 50%;
+        }
+
+        .section-divider::before {
+            right: -15px;
+        }
+
+        .section-divider::after {
+            left: -15px;
+        }
+
+        /* Features Section */
+        .features {
+            background: var(--white);
+            padding: 4rem 2rem;
+            margin: 2rem 0;
+            border-radius: 15px;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 3rem 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer h3 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links a {
+            color: var(--white);
+            text-decoration: none;
+            display: block;
+            padding: 0.5rem 0;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--rich-gold) 100%);
+            color: var(--black);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.4s ease;
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .social-icon:hover {
+            transform: translateY(-5px) scale(1.1) rotate(10deg);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.6);
+        
+            transform: scale(1.1);
+            background: var(--dark-gold);
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid #333;
+            color: var(--text-light);
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            text-align: center;
+            animation: luxurySlideDown 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 40px rgba(76, 175, 80, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .success-message span {
+            color: #000000;
+            font-weight: 900;
+            font-size: 1.3em;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 0.3rem 0.8rem;
+            border-radius: 8px;
+            display: inline-block;
+            margin: 0 0.2rem;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes luxurySlideDown {
+            from { 
+                transform: translateY(-40px) scale(0.9); 
+                opacity: 0;
+            }
+            to { 
+                transform: translateY(0) scale(1); 
+                opacity: 1;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--black);
+                padding: 1rem;
+                gap: 0;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .form-container {
+                padding: 1.5rem;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Property Types Icons */
+        .property-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gold);
+            color: var(--black);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            font-weight: bold;
+        }
+
+        /* Stats Section */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.75rem;
+            margin: 1.5rem 0;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 1.2rem 0.8rem;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--rich-gold) 50%, var(--gold) 100%);
+            border-radius: 12px;
+            color: var(--black);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
+            animation: rotateBackground 15s linear infinite;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+        }
+
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 900;
+            margin-bottom: 0.3rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            font-weight: 600;
+            position: relative;
+            z-index: 1;
+            letter-spacing: 0.3px;
+        }
+
+        /* Radio Group */
+        .radio-group {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: nowrap;
+            align-items: center;
+        }
+
+        .radio-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .radio-item input[type="radio"] {
+            width: auto;
+            cursor: pointer;
+            accent-color: var(--gold);
+        }
+
+        .radio-item label {
+            cursor: pointer;
+            margin: 0;
+        }
+
+        /* File Upload */
+        .file-upload {
+            border: 2px dashed var(--gold);
+            padding: 2rem;
+            text-align: center;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .file-upload:hover {
+            background: rgba(212, 175, 55, 0.05);
+        }
+
+        .file-upload input[type="file"] {
+            display: none;
+        }
+
+        /* Info Box */
+        .info-box {
+            background: #fff3cd;
+            border-right: 4px solid var(--gold);
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+
+        .info-box strong {
+            color: var(--black);
+        }
+
+        /* Loading Animation */
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: var(--white);
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+    </style>
+</head>
+<body>
+    <div id="website-content">
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23D4AF37' d='M30,70 L30,40 L20,50 L30,60 L30,30 L50,50 L70,30 L70,60 L80,50 L70,40 L70,70 L50,50 Z'/%3E%3C/svg%3E" alt="Logo" class="logo">
+                <span class="brand-name">عبدالإله المانع</span>
+            </div>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#" onclick="showPage('home')">الرئيسية</a></li>
+                    <li><a href="#" onclick="showPage('interest')">سجّل اهتمامك</a></li>
+                    <li><a href="#" onclick="showPage('list-property')">اعرض عقارك</a></li>
+                    <li><a href="#" onclick="showPage('request-property')">اطلب عقارك</a></li>
+                    <li><a href="#" onclick="showPage('promo_prop')">📢 تسويق عقارات</a></li>
+                    <li><a href="#" onclick="showPage('gallery')">معرض الأعمال</a></li>
+                    <li><a href="#" onclick="showPage('brokers')">خريطة الوسطاء</a></li>
+                    <li><a href="#" onclick="showPage('partners')">شركاؤنا</a></li>
+                    <li><a href="#" onclick="showPage('suggestion')">💡 لدي اقتراح</a></li>
+                    <li><a href="#" onclick="showPage('contact')">تواصل معنا</a></li>
+                </ul>
+                <button class="mobile-menu-btn" onclick="toggleMenu()">☰ القائمة</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>منصتك العقارية المتكاملة</h1>
+            <p>وصلت لوجهتك العقارية</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="showPage('interest')">سجّل اهتمامك</button>
+                <button class="btn btn-secondary" onclick="showPage('list-property')">اعرض عقارك</button>
+                <button class="btn btn-secondary" onclick="showPage('request-property')">اطلب عقارك</button>
+                <button class="btn btn-secondary" onclick="showPage('promo_prop')">📢 تسويق عقارات</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <!-- Stats -->
+            <div class="stats" id="statsSection">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="500">0+</div>
+                    <div class="stat-label">عقار متاح</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="1200">0+</div>
+                    <div class="stat-label">عميل راضٍ</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="150">0+</div>
+                    <div class="stat-label">وسيط معتمد</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="50">0+</div>
+                    <div class="stat-label">مطوّر شريك</div>
+                </div>
+            </div>
+
+            <!-- Features -->
+            <div class="section-header">
+                <h2>لماذا تختار منصتنا؟</h2>
+                <div class="section-divider"></div>
+                <p>نقدم لك تجربة عقارية فريدة ومتكاملة</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="property-icon">🏠</div>
+                    <h3>عقارات متنوعة</h3>
+                    <p>مئات العقارات من فلل وشقق وأراضي في جميع أنحاء الرياض</p>
+                </div>
+
+                <div class="card">
+                    <div class="property-icon">🤝</div>
+                    <h3>وسطاء معتمدون</h3>
+                    <p>شبكة من الوسطاء المرخصين من الهيئة العامة للعقار</p>
+                </div>
+
+                <div class="card">
+                    <div class="property-icon">🧠</div>
+                    <h3>مقارنة ذكية</h3>
+                    <p>نظام ذكي يربط طلبات الشراء بالعقارات المناسبة تلقائياً</p>
+                </div>
+
+                <div class="card">
+                    <div class="property-icon">📱</div>
+                    <h3>إشعارات فورية</h3>
+                    <p>احصل على تنبيهات واتساب عند توفر عقار يناسب اهتمامك</p>
+                </div>
+
+                <div class="card">
+                    <div class="property-icon">🏆</div>
+                    <h3>مزادات عقارية</h3>
+                    <p>تابع المزادات العقارية وسجل اهتمامك للحصول على أفضل الفرص</p>
+                </div>
+
+                <div class="card">
+                    <div class="property-icon">✅</div>
+                    <h3>موثوق ومرخص</h3>
+                    <p>منصة مرخصة عقارياً وإعلامياً لضمان حقوقك</p>
+                </div>
+            </div>
+
+            <!-- How it Works -->
+            <div class="features">
+                <div class="section-header">
+                    <h2>كيف نعمل؟</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>1️⃣ سجّل اهتمامك</h3>
+                        <p>اختر نوع العقار والمنطقة المهتم بها</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>2️⃣ احصل على إشعارات</h3>
+                        <p>تصلك رسائل واتساب بالعروض الجديدة</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>3️⃣ تواصل مباشرة</h3>
+                        <p>تواصل مع المالك أو الوسيط مباشرة</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Subscription Status Section -->
+            <div class="form-container" style="margin-top: 3rem;">
+                <div class="section-header">
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">🔍 حالة الاشتراك</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">تحقق من حالة تسجيلك أو قم بإلغاء الاشتراك</p>
+                </div>
+
+                <div id="subscriptionCheckResult" style="display: none; margin: 1.5rem 0;"></div>
+
+                <form id="checkSubscriptionForm" onsubmit="checkSubscription(event)" style="max-width: 400px; margin: 0 auto;">
+                    <div class="form-group">
+                        <label for="checkPhone">رقم الجوال *</label>
+                        <input type="tel" id="checkPhone" required placeholder="05XXXXXXXX" pattern="05[0-9]{8}">
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">تحقق من الحالة</button>
+                </form>
+
+                <div id="unsubscribeSection" style="display: none; margin-top: 2rem; max-width: 400px; margin-left: auto; margin-right: auto;">
+                    <div class="info-box" style="background: #fff3cd; border-right: 4px solid #ff6b6b; padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
+                        <strong>⚠️ تنبيه:</strong> سيتم حذف رقمك من قائمة تسجيل الاهتمام ولن تصلك أي إشعارات مستقبلية.
+                    </div>
+                    <button onclick="unsubscribeNumber()" class="btn" style="width: 100%; background: #dc3545; color: white; border: none;">
+                        🗑️ إلغاء الاشتراك
+                    </button>
+                </div>
+            </div>
+
+            <!-- CTA Section -->
+            <div class="form-container" style="text-align: center;">
+                <h2 style="margin-bottom: 1rem;">جاهز للبدء؟</h2>
+                <p style="margin-bottom: 2rem; color: var(--text-light);">انضم إلى آلاف العملاء الراضين</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="showPage('interest')">سجّل اهتمامك الآن</button>
+                    <button class="btn btn-secondary" onclick="showPage('list-property')">اعرض عقارك</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interest Registration Page -->
+        <div id="interest" class="page">
+            <div class="section-header">
+                <h2 style="font-size: 2.2rem;">📩 سجّل اهتمامك</h2>
+                <div class="section-divider" style="margin: 1.5rem auto;"></div>
+                <p style="font-size: 0.75rem; color: var(--text-light); line-height: 1.5; max-width: 600px; margin: 0 auto;">
+                    هذا النموذج تسجيل اهتمام في:<br>
+                    ( العروض العقارية - المزادات العقارية - افتتاح المشاريع العقارية - فرص استثمارية - تسويق عقارات - تقييم عقارات )
+                </p>
+            </div>
+
+            <div class="form-container">
+                <div class="success-message" id="interestSuccess">
+                    🎉 تم تسجيل اهتمامك بنجاح!<br><br>
+                    <strong>ستصلك رسالة واتساب خلال لحظات بهذا النص:</strong><br><br>
+                    <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px; margin-top: 0.5rem; text-align: right; direction: rtl; color: #000000; font-weight: 500;">
+                        مرحباً بك في <strong>عبدالإله المانع العقارية</strong> 🏡<br><br>
+                        شكراً لتسجيل اهتمامك معنا!<br><br>
+                        📋 رقم التسجيل: <strong>#<span id="interestRegNum" style="color: #D4AF37; font-weight: 900;">1234</span></strong><br><br>
+                        <strong style="font-size: 1.1em;">⚠️ الرجاء الرد على هذه الرسالة بكلمة ( اشتراك )</strong><br><br>
+                        بعد ردك، ستصلك رسالة تأكيد فوراً ✅
+                    </div>
+                </div>
+
+                <form id="interestForm" onsubmit="submitInterest(event)">
+                    <div class="form-group">
+                        <label for="fullName">الاسم الكامل *</label>
+                        <input type="text" id="fullName" required placeholder="أدخل اسمك الكامل">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">رقم الجوال *</label>
+                        <input type="tel" id="phone" required placeholder="05XXXXXXXX" pattern="05[0-9]{8}">
+                    </div>
+
+                    <div class="form-group">
+                        <label>هــــل أنـــت ؟ *</label>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="radio" id="interested" name="registerType" value="مهتم بالمجال العقاري" required>
+                                <label for="interested">💡 مهتم بالمجال العقاري</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="developer" name="registerType" value="شركة تطوير عقاري">
+                                <label for="developer">🏗️ شركة تطوير عقاري</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="marketingCompany" name="registerType" value="شركة تسويق عقاري">
+                                <label for="marketingCompany">📢 شركة تسويق عقاري</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="broker" name="registerType" value="وسيط عقاري">
+                                <label for="broker">🤝 وسيط عقاري</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="other" name="registerType" value="أخرى">
+                                <label for="other">✨ أخرى</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="clientArea">منطقتك (أين تسكن حالياً؟) *</label>
+                        <div class="autocomplete-container">
+                            <input type="text" id="clientArea" required placeholder="اكتب لتبحث... (مثال: الرياض)" autocomplete="off">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>نوع الاهتمام *</label>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="offers" name="interestType" value="offers" onchange="toggleOffersLocation()">
+                                <label for="offers">🏘️ العروض العقارية</label>
+                            </div>
+                            <!-- Sub-options for العروض العقارية -->
+                            <div id="offersLocationGroup" style="display: none; grid-column: 1 / -1;">
+                                <div class="checkbox-group" style="margin-top: 0.5rem;">
+                                    <div class="checkbox-item" style="border-color: rgba(212, 175, 55, 0.4); background: rgba(212, 175, 55, 0.05);">
+                                        <input type="checkbox" id="offersNorth" name="offersLocation" value="شمال الرياض">
+                                        <label for="offersNorth">🧭 شمال الرياض</label>
+                                    </div>
+                                    <div class="checkbox-item" style="border-color: rgba(212, 175, 55, 0.4); background: rgba(212, 175, 55, 0.05);">
+                                        <input type="checkbox" id="offersEast" name="offersLocation" value="شرق الرياض">
+                                        <label for="offersEast">🧭 شرق الرياض</label>
+                                    </div>
+                                    <div class="checkbox-item" style="border-color: rgba(212, 175, 55, 0.4); background: rgba(212, 175, 55, 0.05);">
+                                        <input type="checkbox" id="offersWest" name="offersLocation" value="غرب الرياض">
+                                        <label for="offersWest">🧭 غرب الرياض</label>
+                                    </div>
+                                    <div class="checkbox-item" style="border-color: rgba(212, 175, 55, 0.4); background: rgba(212, 175, 55, 0.05);">
+                                        <input type="checkbox" id="offersSouth" name="offersLocation" value="جنوب الرياض">
+                                        <label for="offersSouth">🧭 جنوب الرياض</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="auctions" name="interestType" value="auctions">
+                                <label for="auctions">⚖️ المزادات العقارية</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="newProjects" name="interestType" value="newProjects">
+                                <label for="newProjects">🏗️ افتتاح المشاريع العقارية</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="investments" name="interestType" value="investments">
+                                <label for="investments">💼 فرص استثمارية</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="marketingInterest" name="interestType" value="promo_prop">
+                                <label for="marketingInterest">📢 تسويق عقارات</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="evaluation" name="interestType" value="evaluation">
+                                <label for="evaluation">📊 تقييم عقارات</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="interestArea">منطقة الاهتمام *</label>
+                        <select id="interestArea" required>
+                            <option value="الرياض" selected>منطقة الرياض</option>
+                        </select>
+                        <small style="color: #dc3545; font-weight: 600; display: block; margin-top: 0.5rem;">
+                            حالياً الخدمة متوفرة فقط في الرياض<br>
+                            قريباً التوسع في جميع مناطق المملكة 🚀
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label>رسائل واتساب *</label>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="whatsappConsent" name="whatsappConsent" required>
+                                <label for="whatsappConsent" style="font-size: 0.85rem; line-height: 1.4;">
+                                    <span style="white-space: nowrap;">أوافق على استقبال رسائل واتساب</span>
+                                    <small style="color: var(--text-light); display: block; margin-top: 0.3rem; font-size: 0.75rem;">(حسب نوع الاهتمام المحدد)</small>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <strong>ملاحظة:</strong> <span style="white-space: nowrap;">سيتم إرسال رسالة عبر واتساب.</span><br>
+                        <span style="white-space: nowrap;">يرجى الرد عليها بكلمة ( <strong>اشتراك</strong> )</span> لتأكيد عملية التسجيل.
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">تسجيل الاهتمام</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- List Property Page -->
+        <div id="list-property" class="page">
+            <div class="section-header">
+                <h2>🏘️ اعرض عقارك للبيع</h2>
+                <div class="section-divider"></div>
+                <p>املأ البيانات وسنتواصل معك لتسويق عقارك بأفضل طريقة ممكنة</p>
+            </div>
+
+            <div class="form-container">
+                <!-- User Type Selection -->
+                <div id="userTypeSelection">
+                    <div class="form-group">
+                        <label style="font-size: 1.1rem; font-weight: bold; color: var(--black); margin-bottom: 0.5rem; display: block;">من أنت؟ *</label>
+                        <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 1.5rem;">من فضلك اختر الخيار المناسب</p>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item" style="cursor: pointer; transition: all 0.3s;" onclick="selectUserType('owner')">
+                                <input type="radio" id="userOwner" name="userType" value="owner" required>
+                                <label for="userOwner" style="cursor: pointer;">👤 مالك عقار</label>
+                            </div>
+                            <div class="checkbox-item" style="cursor: pointer; transition: all 0.3s;" onclick="selectUserType('broker-with-contract')">
+                                <input type="radio" id="userBrokerWithContract" name="userType" value="broker-with-contract">
+                                <label for="userBrokerWithContract" style="cursor: pointer;">
+                                    🤝 وسيط عقاري
+                                    <small style="display: block; color: #dc3545; font-size: 0.75rem; margin-top: 0.3rem; font-weight: normal;">
+                                        (يتطلب وجود عقد وساطة مع المالك)
+                                    </small>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rejection Message for Broker without Contract -->
+                <div id="brokerRejectionMessage" style="display: none; background: #ffe6e6; border-right: 4px solid #dc3545; padding: 1.5rem; border-radius: 8px; margin: 2rem 0; text-align: center;">
+                    <h3 style="color: #dc3545; margin-bottom: 1rem;">❌ نعتذر منك</h3>
+                    <p style="color: #721c24; font-size: 1.1rem; line-height: 1.8; font-weight: 500;">
+                        <strong>لا يمكن قبول أي عروض عقارية بدون عقد وساطة مع المالك !!</strong>
+                    </p>
+                </div>
+
+                <!-- Property Form (Hidden Initially) -->
+                <div id="propertyFormContainer" style="display: none;">
+                    <div class="success-message" id="propertySuccess">
+                        🎉 تم إرسال طلبك بنجاح! رقم الطلب: #<span id="propertyRequestNum"></span>
+                    </div>
+
+                    <form id="propertyForm" onsubmit="submitProperty(event)">
+                    <div class="form-group">
+                        <label>نوع العقار *</label>
+                        <div class="property-type-group">
+                            <div class="checkbox-item">
+                                <input type="radio" id="villa" name="propertyType" value="villa" required>
+                                <label for="villa">🏡 فيلا</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="duplex" name="propertyType" value="duplex">
+                                <label for="duplex">🏘️ دوبلكس</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="townhouse" name="propertyType" value="townhouse">
+                                <label for="townhouse">🏘️ تاون هاوس</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="apartment" name="propertyType" value="apartment">
+                                <label for="apartment">🏢 شقة</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="floor" name="propertyType" value="floor">
+                                <label for="floor">🏠 دور</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="land-residential" name="propertyType" value="land-residential">
+                                <label for="land-residential"><span style="filter: brightness(1.3) saturate(0.5);">🟫</span> أرض (سكني)</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="land-commercial" name="propertyType" value="land-commercial">
+                                <label for="land-commercial">🟤 أرض (تجاري)</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="land-agricultural" name="propertyType" value="land-agricultural">
+                                <label for="land-agricultural">🟢 أرض (زراعي)</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="building" name="propertyType" value="building">
+                                <label for="building">🏢 عمارة</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="commercial" name="propertyType" value="commercial">
+                                <label for="commercial">🏪 محل تجاري</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="warehouse" name="propertyType" value="warehouse">
+                                <label for="warehouse">📦 مستودع</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="farm" name="propertyType" value="farm">
+                                <label for="farm">🌾 مزرعة</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">المدينة *</label>
+                        <select id="city" required>
+                            <option value="الرياض" selected>الرياض</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="district">الحي *</label>
+                        <select id="district" required>
+                            <option value="">اختر الحي</option>
+                            <option value="العليا">العليا</option>
+                            <option value="الملقا">الملقا</option>
+                            <option value="النرجس">النرجس</option>
+                            <option value="الياسمين">الياسمين</option>
+                            <option value="الربوة">الربوة</option>
+                            <option value="المروج">المروج</option>
+                            <option value="الصحافة">الصحافة</option>
+                            <option value="النخيل">النخيل</option>
+                            <option value="الورود">الورود</option>
+                            <option value="الريان">الريان</option>
+                            <option value="الفلاح">الفلاح</option>
+                            <option value="العقيق">العقيق</option>
+                            <option value="المحمدية">المحمدية</option>
+                            <option value="الشفا">الشفا</option>
+                            <option value="الروضة">الروضة</option>
+                            <option value="قرطبة">قرطبة</option>
+                            <option value="الغدير">الغدير</option>
+                            <option value="السليمانية">السليمانية</option>
+                            <option value="الملز">الملز</option>
+                            <option value="المرسلات">المرسلات</option>
+                            <option value="النسيم الشرقي">النسيم الشرقي</option>
+                            <option value="النسيم الغربي">النسيم الغربي</option>
+                            <option value="الصفا">الصفا</option>
+                            <option value="النهضة">النهضة</option>
+                            <option value="الوادي">الوادي</option>
+                            <option value="السويدي">السويدي</option>
+                            <option value="الشميسي">الشميسي</option>
+                            <option value="المنصورة">المنصورة</option>
+                            <option value="الفيصلية">الفيصلية</option>
+                            <option value="الخالدية">الخالدية</option>
+                            <option value="الرائد">الرائد</option>
+                            <option value="الندى">الندى</option>
+                            <option value="الحمراء">الحمراء</option>
+                            <option value="الرحمانية">الرحمانية</option>
+                            <option value="عرقة">عرقة</option>
+                            <option value="الدار البيضاء">الدار البيضاء</option>
+                            <option value="الرمال">الرمال</option>
+                            <option value="المنار">المنار</option>
+                            <option value="الرفيعة">الرفيعة</option>
+                            <option value="الأندلس">الأندلس</option>
+                            <option value="المعذر">المعذر</option>
+                            <option value="الخزان">الخزان</option>
+                            <option value="الدريهمية">الدريهمية</option>
+                            <option value="العارض">العارض</option>
+                            <option value="اليرموك">اليرموك</option>
+                            <option value="المصيف">المصيف</option>
+                            <option value="القيروان">القيروان</option>
+                            <option value="الأزدهار">الأزدهار</option>
+                            <option value="الفاروق">الفاروق</option>
+                            <option value="الواحة">الواحة</option>
+                            <option value="الرمانة">الرمانة</option>
+                            <option value="الغنامية">الغنامية</option>
+                            <option value="السلام">السلام</option>
+                            <option value="طويق">طويق</option>
+                            <option value="المونسية">المونسية</option>
+                            <option value="الصناعية">الصناعية</option>
+                            <option value="الشهداء">الشهداء</option>
+                            <option value="الفوطة">الفوطة</option>
+                            <option value="لبن">لبن</option>
+                            <option value="الجزيرة">الجزيرة</option>
+                            <option value="المعيزيلة">المعيزيلة</option>
+                            <option value="أم الحمام الشرقي">أم الحمام الشرقي</option>
+                            <option value="أم الحمام الغربي">أم الحمام الغربي</option>
+                            <option value="الفيحاء">الفيحاء</option>
+                            <option value="الوشم">الوشم</option>
+                            <option value="الضباط">الضباط</option>
+                            <option value="الموسى">الموسى</option>
+                            <option value="العود">العود</option>
+                            <option value="الريف">الريف</option>
+                            <option value="البديعة">البديعة</option>
+                            <option value="حطين">حطين</option>
+                            <option value="المغرزات">المغرزات</option>
+                            <option value="الربيع">الربيع</option>
+                            <option value="العزيزية">العزيزية</option>
+                            <option value="المنفوحة">المنفوحة</option>
+                            <option value="الشعلان">الشعلان</option>
+                            <option value="ظهرة لبن">ظهرة لبن</option>
+                            <option value="الديرة">الديرة</option>
+                            <option value="منفوحة الجديدة">منفوحة الجديدة</option>
+                            <option value="الدحو">الدحو</option>
+                            <option value="المصانع">المصانع</option>
+                            <option value="المنصورية">المنصورية</option>
+                            <option value="السعادة">السعادة</option>
+                            <option value="نمار">نمار</option>
+                            <option value="العريجاء">العريجاء</option>
+                            <option value="الحاير">الحاير</option>
+                            <option value="عريض">عريض</option>
+                            <option value="القدس">القدس</option>
+                            <option value="غرناطة">غرناطة</option>
+                            <option value="الرمال الذهبية">الرمال الذهبية</option>
+                            <option value="التعاون">التعاون</option>
+                            <option value="الحزم">الحزم</option>
+                            <option value="المهدية">المهدية</option>
+                            <option value="الملك فهد">الملك فهد</option>
+                            <option value="الملك عبدالله">الملك عبدالله</option>
+                            <option value="المعذر الشمالي">المعذر الشمالي</option>
+                            <option value="الإسكان">الإسكان</option>
+                            <option value="القرى">القرى</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="area">المساحة (بالمتر المربع) *</label>
+                        <input type="number" id="area" required placeholder="مثال: 500" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="priceFrom">سوم العقار (ريال)</label>
+                        <input type="number" id="priceFrom" placeholder="مثال: 1000000" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="priceTo">سعر البيع (ريال) *</label>
+                        <input type="number" id="priceTo" required placeholder="مثال: 1500000" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <div class="form-group">
+                        <label>📊 نوع التسويق *</label>
+                        <div class="checkbox-group" style="grid-template-columns: 1fr 1fr;">
+                            <div class="checkbox-item" onclick="selectFeeType('commission')">
+                                <input type="radio" id="feeCommission" name="feeType" value="commission" required>
+                                <label for="feeCommission">عمولة التسويق</label>
+                            </div>
+                            <div class="checkbox-item" onclick="selectFeeType('brokerFee')">
+                                <input type="radio" id="feeBroker" name="feeType" value="brokerFee">
+                                <label for="feeBroker">نسبة السعي</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Commission Select (hidden by default) -->
+                    <div class="form-group" id="commissionField" style="display: none;">
+                        <label for="commission">اختر نسبة عمولة التسويق *</label>
+                        <select id="commission">
+                            <option value="">اختر النسبة</option>
+                            <option value="1%">1%</option>
+                            <option value="1.5%">1.5%</option>
+                            <option value="2%">2%</option>
+                            <option value="2.5%">2.5%</option>
+                            <option value="مبلغ ثابت">مبلغ ثابت</option>
+                        </select>
+                        <small style="color: #dc3545; font-weight: 600; display: block; margin-top: 0.5rem; line-height: 1.6; font-size: 0.75rem;">
+                            مبلغ ( عمولة التسويق ) يتم الاتفاق عليه لاحقاً يدفع مرة واحدة فقط ويكون البيع مباشرة من المالك ولا لنا الحق بالمطالبة بالسعي
+                        </small>
+                    </div>
+
+                    <!-- Broker Fee Select (hidden by default) -->
+                    <div class="form-group" id="brokerFeeField" style="display: none;">
+                        <label for="brokerFee">اختر نسبة السعي *</label>
+                        <select id="brokerFee">
+                            <option value="">اختر النسبة</option>
+                            <option value="2.5%">2.5%</option>
+                            <option value="5%">5%</option>
+                        </select>
+                        <small style="color: #dc3545; font-weight: 600; display: block; margin-top: 0.5rem; line-height: 1.6; font-size: 0.75rem;">
+                            يتطلب وجود عقد وساطة لتكملة الإجراءات النظامية من الهيئة العامة للعقار بخطوات بسيطة
+                        </small>
+                    </div>
+
+                    <div class="form-group" id="evaluationField">
+                        <label>قيّم عقارك (اختياري)</label>
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <input type="radio" id="evalYes" name="evaluation" value="yes" onchange="toggleEvaluationWarning(true)">
+                                <label for="evalYes">نعم، أرغب في تقييم عقاري</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="evalNo" name="evaluation" value="no" checked onchange="toggleEvaluationWarning(false)">
+                                <label for="evalNo">لا حاجة</label>
+                            </div>
+                        </div>
+                        <div id="evaluationWarning" style="display: none; background: #ffe6e6; border-right: 4px solid #dc3545; padding: 1rem; border-radius: 8px; margin-top: 1rem;">
+                            <strong style="color: #dc3545;">⚠️ تنبيه:</strong><br>
+                            <span style="color: #721c24; font-size: 0.9rem; line-height: 1.6;">
+                                سيتم رفع طلب لشركات التقييم العقاري وسيتم التواصل معك من قبل شركة التقييم.<br>
+                                <strong>علماً أن الخدمة لها مقابل مالي سيتم تحديده لاحقاً بالتنسيق مع شركة التقييم.</strong>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="form-group" id="adLicenseField" style="display: none;">
+                        <label for="adLicense">📋 رقم الترخيص الإعلاني *</label>
+                        <input type="number" id="adLicense" placeholder="هنا أدخل رقم الترخيص الإعلاني مع المالك" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ownerPhone" id="ownerPhoneLabel">رقم التواصل *</label>
+                        <input type="tel" id="ownerPhone" required placeholder="05XXXXXXXX" pattern="05[0-9]{8}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">ملاحظات إضافية</label>
+                        <textarea id="notes" placeholder="أضف أي ملاحظات أو تفاصيل إضافية..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>صور العقار (اختياري)</label>
+                        <div class="file-upload" onclick="document.getElementById('propertyImages').click()">
+                            <input type="file" id="propertyImages" accept="image/*" multiple>
+                            <p>📷 اضغط لرفع الصور</p>
+                            <small style="color: var(--text-light)">يمكنك رفع عدة صور</small>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <strong>متطلبات نظامية:</strong> سيتطلب منك توقيع عقد وساطة وتقديم المستندات اللازمة قبل نشر العقار.
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">إرسال الطلب</button>
+                </form>
+            </div>
+        </div>
+
+
+
+        <!-------------->
+        <!-- Request Property Page (اطلب عقارك) -->
+                <div id="request-property" class="page">
+
+            <div class="section-header">
+                <h2>🏘️ اعرض عقارك للبيع</h2>
+                <div class="section-divider"></div>
+                <p>املأ البيانات وسنتواصل معك لتسويق عقارك بأفضل طريقة ممكنة</p>
+            </div>
+
+            <div class="form-container">
+                <!-- User Type Selection -->
+                <div id="rp_userTypeSelection">
+                    <div class="form-group">
+                        <label style="font-size: 1.1rem; font-weight: bold; color: var(--black); margin-bottom: 0.5rem; display: block;">من أنت؟ *</label>
+                        <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 1.5rem;">من فضلك اختر الخيار المناسب</p>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item" style="cursor: pointer; transition: all 0.3s;" onclick="selectUserTypeRP('owner')">
+                                <input type="radio" id="rp_userOwner" name="rp_userType" value="owner" required>
+                                <label for="rp_userOwner" style="cursor: pointer;">👤 مالك عقار</label>
+                            </div>
+                            <div class="checkbox-item" style="cursor: pointer; transition: all 0.3s;" onclick="selectUserTypeRP('broker-with-contract')">
+                                <input type="radio" id="rp_userBrokerWithContract" name="rp_userType" value="broker-with-contract">
+                                <label for="rp_userBrokerWithContract" style="cursor: pointer;">
+                                    🤝 وسيط عقاري
+                                    <small style="display: block; color: #dc3545; font-size: 0.75rem; margin-top: 0.3rem; font-weight: normal;">
+                                        (يتطلب وجود عقد وساطة مع المالك)
+                                    </small>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rejection Message for Broker without Contract -->
+                <div id="rp_brokerRejectionMessage" style="display: none; background: #ffe6e6; border-right: 4px solid #dc3545; padding: 1.5rem; border-radius: 8px; margin: 2rem 0; text-align: center;">
+                    <h3 style="color: #dc3545; margin-bottom: 1rem;">❌ نعتذر منك</h3>
+                    <p style="color: #721c24; font-size: 1.1rem; line-height: 1.8; font-weight: 500;">
+                        <strong>لا يمكن قبول أي عروض عقارية بدون عقد وساطة مع المالك !!</strong>
+                    </p>
+                </div>
+
+                <!-- Property Form (Hidden Initially) -->
+                <div id="rp_propertyFormContainer" style="display: none;">
+                    <div class="success-message" id="rp_propertySuccess">
+                        🎉 تم إرسال طلبك بنجاح! رقم الطلب: #<span id="rp_propertyRequestNum"></span>
+                    </div>
+
+                    <form id="rp_propertyForm" onsubmit="submitPropertyRP(event)">
+                    <div class="form-group">
+                        <label>نوع العقار *</label>
+                        <div class="property-type-group">
+                            <div class="checkbox-item">
+                                <input type="radio" id="rp_villa" name="rp_propertyType" value="villa" required>
+                                <label for="rp_villa">🏡 فيلا</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="rp_duplex" name="rp_propertyType" value="duplex">
+                                <label for="rp_duplex">🏘️ دوبلكس</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="rp_townhouse" name="rp_propertyType" value="townhouse">
+                                <label for="rp_townhouse">🏘️ تاون هاوس</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="rp_apartment" name="rp_propertyType" value="apartment">
+                                <label for="rp_apartment">🏢 شقة</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="rp_floor" name="rp_propertyType" value="floor">
+                                <label for="rp_floor">🏠 دور</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="rp_land-residential" name="rp_propertyType" value="land-residential">
+                                <label for="rp_land-residential"><span style="filter: brightness(1.3) saturate(0.5);">🟫</span> أرض (سكني)</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="rp_land-commercial" name="rp_propertyType" value="land-commercial">
+                                <label for="rp_land-commercial">🟤 أرض (تجاري)</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="rp_land-agricultural" name="rp_propertyType" value="land-agricultural">
+                                <label for="rp_land-agricultural">🟢 أرض (زراعي)</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="rp_building" name="rp_propertyType" value="building">
+                                <label for="rp_building">🏢 عمارة</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="rp_commercial" name="rp_propertyType" value="commercial">
+                                <label for="rp_commercial">🏪 محل تجاري</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="rp_warehouse" name="rp_propertyType" value="warehouse">
+                                <label for="rp_warehouse">📦 مستودع</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="rp_farm" name="rp_propertyType" value="farm">
+                                <label for="rp_farm">🌾 مزرعة</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rp_city">المدينة *</label>
+                        <select id="rp_city" required>
+                            <option value="الرياض" selected>الرياض</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rp_district">الحي *</label>
+                        <select id="rp_district" required>
+                            <option value="">اختر الحي</option>
+                            <option value="العليا">العليا</option>
+                            <option value="الملقا">الملقا</option>
+                            <option value="النرجس">النرجس</option>
+                            <option value="الياسمين">الياسمين</option>
+                            <option value="الربوة">الربوة</option>
+                            <option value="المروج">المروج</option>
+                            <option value="الصحافة">الصحافة</option>
+                            <option value="النخيل">النخيل</option>
+                            <option value="الورود">الورود</option>
+                            <option value="الريان">الريان</option>
+                            <option value="الفلاح">الفلاح</option>
+                            <option value="العقيق">العقيق</option>
+                            <option value="المحمدية">المحمدية</option>
+                            <option value="الشفا">الشفا</option>
+                            <option value="الروضة">الروضة</option>
+                            <option value="قرطبة">قرطبة</option>
+                            <option value="الغدير">الغدير</option>
+                            <option value="السليمانية">السليمانية</option>
+                            <option value="الملز">الملز</option>
+                            <option value="المرسلات">المرسلات</option>
+                            <option value="النسيم الشرقي">النسيم الشرقي</option>
+                            <option value="النسيم الغربي">النسيم الغربي</option>
+                            <option value="الصفا">الصفا</option>
+                            <option value="النهضة">النهضة</option>
+                            <option value="الوادي">الوادي</option>
+                            <option value="السويدي">السويدي</option>
+                            <option value="الشميسي">الشميسي</option>
+                            <option value="المنصورة">المنصورة</option>
+                            <option value="الفيصلية">الفيصلية</option>
+                            <option value="الخالدية">الخالدية</option>
+                            <option value="الرائد">الرائد</option>
+                            <option value="الندى">الندى</option>
+                            <option value="الحمراء">الحمراء</option>
+                            <option value="الرحمانية">الرحمانية</option>
+                            <option value="عرقة">عرقة</option>
+                            <option value="الدار البيضاء">الدار البيضاء</option>
+                            <option value="الرمال">الرمال</option>
+                            <option value="المنار">المنار</option>
+                            <option value="الرفيعة">الرفيعة</option>
+                            <option value="الأندلس">الأندلس</option>
+                            <option value="المعذر">المعذر</option>
+                            <option value="الخزان">الخزان</option>
+                            <option value="الدريهمية">الدريهمية</option>
+                            <option value="العارض">العارض</option>
+                            <option value="اليرموك">اليرموك</option>
+                            <option value="المصيف">المصيف</option>
+                            <option value="القيروان">القيروان</option>
+                            <option value="الأزدهار">الأزدهار</option>
+                            <option value="الفاروق">الفاروق</option>
+                            <option value="الواحة">الواحة</option>
+                            <option value="الرمانة">الرمانة</option>
+                            <option value="الغنامية">الغنامية</option>
+                            <option value="السلام">السلام</option>
+                            <option value="طويق">طويق</option>
+                            <option value="المونسية">المونسية</option>
+                            <option value="الصناعية">الصناعية</option>
+                            <option value="الشهداء">الشهداء</option>
+                            <option value="الفوطة">الفوطة</option>
+                            <option value="لبن">لبن</option>
+                            <option value="الجزيرة">الجزيرة</option>
+                            <option value="المعيزيلة">المعيزيلة</option>
+                            <option value="أم الحمام الشرقي">أم الحمام الشرقي</option>
+                            <option value="أم الحمام الغربي">أم الحمام الغربي</option>
+                            <option value="الفيحاء">الفيحاء</option>
+                            <option value="الوشم">الوشم</option>
+                            <option value="الضباط">الضباط</option>
+                            <option value="الموسى">الموسى</option>
+                            <option value="العود">العود</option>
+                            <option value="الريف">الريف</option>
+                            <option value="البديعة">البديعة</option>
+                            <option value="حطين">حطين</option>
+                            <option value="المغرزات">المغرزات</option>
+                            <option value="الربيع">الربيع</option>
+                            <option value="العزيزية">العزيزية</option>
+                            <option value="المنفوحة">المنفوحة</option>
+                            <option value="الشعلان">الشعلان</option>
+                            <option value="ظهرة لبن">ظهرة لبن</option>
+                            <option value="الديرة">الديرة</option>
+                            <option value="منفوحة الجديدة">منفوحة الجديدة</option>
+                            <option value="الدحو">الدحو</option>
+                            <option value="المصانع">المصانع</option>
+                            <option value="المنصورية">المنصورية</option>
+                            <option value="السعادة">السعادة</option>
+                            <option value="نمار">نمار</option>
+                            <option value="العريجاء">العريجاء</option>
+                            <option value="الحاير">الحاير</option>
+                            <option value="عريض">عريض</option>
+                            <option value="القدس">القدس</option>
+                            <option value="غرناطة">غرناطة</option>
+                            <option value="الرمال الذهبية">الرمال الذهبية</option>
+                            <option value="التعاون">التعاون</option>
+                            <option value="الحزم">الحزم</option>
+                            <option value="المهدية">المهدية</option>
+                            <option value="الملك فهد">الملك فهد</option>
+                            <option value="الملك عبدالله">الملك عبدالله</option>
+                            <option value="المعذر الشمالي">المعذر الشمالي</option>
+                            <option value="الإسكان">الإسكان</option>
+                            <option value="القرى">القرى</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rp_area">المساحة (بالمتر المربع) *</label>
+                        <input type="number" id="rp_area" required placeholder="مثال: 500" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rp_priceFrom">سوم العقار (ريال)</label>
+                        <input type="number" id="rp_priceFrom" placeholder="مثال: 1000000" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rp_priceTo">سعر البيع (ريال) *</label>
+                        <input type="number" id="rp_priceTo" required placeholder="مثال: 1500000" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <div class="form-group">
+                        <label>📊 نوع التسويق *</label>
+                        <div class="checkbox-group" style="grid-template-columns: 1fr 1fr;">
+                            <div class="checkbox-item" onclick="selectFeeTypeRP('commission')">
+                                <input type="radio" id="rp_feeCommission" name="rp_feeType" value="commission" required>
+                                <label for="rp_feeCommission">عمولة التسويق</label>
+                            </div>
+                            <div class="checkbox-item" onclick="selectFeeTypeRP('brokerFee')">
+                                <input type="radio" id="rp_feeBroker" name="rp_feeType" value="brokerFee">
+                                <label for="rp_feeBroker">نسبة السعي</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Commission Select (hidden by default) -->
+                    <div class="form-group" id="rp_commissionField" style="display: none;">
+                        <label for="rp_commission">اختر نسبة عمولة التسويق *</label>
+                        <select id="rp_commission">
+                            <option value="">اختر النسبة</option>
+                            <option value="1%">1%</option>
+                            <option value="1.5%">1.5%</option>
+                            <option value="2%">2%</option>
+                            <option value="2.5%">2.5%</option>
+                            <option value="مبلغ ثابت">مبلغ ثابت</option>
+                        </select>
+                        <small style="color: #dc3545; font-weight: 600; display: block; margin-top: 0.5rem; line-height: 1.6; font-size: 0.75rem;">
+                            مبلغ ( عمولة التسويق ) يتم الاتفاق عليه لاحقاً يدفع مرة واحدة فقط ويكون البيع مباشرة من المالك ولا لنا الحق بالمطالبة بالسعي
+                        </small>
+                    </div>
+
+                    <!-- Broker Fee Select (hidden by default) -->
+                    <div class="form-group" id="rp_brokerFeeField" style="display: none;">
+                        <label for="rp_brokerFee">اختر نسبة السعي *</label>
+                        <select id="rp_brokerFee">
+                            <option value="">اختر النسبة</option>
+                            <option value="2.5%">2.5%</option>
+                            <option value="5%">5%</option>
+                        </select>
+                        <small style="color: #dc3545; font-weight: 600; display: block; margin-top: 0.5rem; line-height: 1.6; font-size: 0.75rem;">
+                            يتطلب وجود عقد وساطة لتكملة الإجراءات النظامية من الهيئة العامة للعقار بخطوات بسيطة
+                        </small>
+                    </div>
+
+                    <div class="form-group" id="rp_evaluationField">
+                        <label>قيّم عقارك (اختياري)</label>
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <input type="radio" id="rp_evalYes" name="rp_evaluation" value="yes" onchange="toggleEvaluationWarningRP(true)">
+                                <label for="rp_evalYes">نعم، أرغب في تقييم عقاري</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="rp_evalNo" name="rp_evaluation" value="no" checked onchange="toggleEvaluationWarningRP(false)">
+                                <label for="rp_evalNo">لا حاجة</label>
+                            </div>
+                        </div>
+                        <div id="rp_evaluationWarning" style="display: none; background: #ffe6e6; border-right: 4px solid #dc3545; padding: 1rem; border-radius: 8px; margin-top: 1rem;">
+                            <strong style="color: #dc3545;">⚠️ تنبيه:</strong><br>
+                            <span style="color: #721c24; font-size: 0.9rem; line-height: 1.6;">
+                                سيتم رفع طلب لشركات التقييم العقاري وسيتم التواصل معك من قبل شركة التقييم.<br>
+                                <strong>علماً أن الخدمة لها مقابل مالي سيتم تحديده لاحقاً بالتنسيق مع شركة التقييم.</strong>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="form-group" id="rp_adLicenseField" style="display: none;">
+                        <label for="rp_adLicense">📋 رقم الترخيص الإعلاني *</label>
+                        <input type="number" id="rp_adLicense" placeholder="هنا أدخل رقم الترخيص الإعلاني مع المالك" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rp_ownerPhone" id="rp_ownerPhoneLabel">رقم التواصل *</label>
+                        <input type="tel" id="rp_ownerPhone" required placeholder="05XXXXXXXX" pattern="05[0-9]{8}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rp_notes">ملاحظات إضافية</label>
+                        <textarea id="rp_notes" placeholder="أضف أي ملاحظات أو تفاصيل إضافية..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>صور العقار (اختياري)</label>
+                        <div class="file-upload" onclick="document.getElementById('rp_propertyImages').click()">
+                            <input type="file" id="rp_propertyImages" accept="image/*" multiple>
+                            <p>📷 اضغط لرفع الصور</p>
+                            <small style="color: var(--text-light)">يمكنك رفع عدة صور</small>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <strong>متطلبات نظامية:</strong> سيتطلب منك توقيع عقد وساطة وتقديم المستندات اللازمة قبل نشر العقار.
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">إرسال الطلب</button>
+                </form>
+            </div>
+        </div>
+
+
+
+        <!-------------->
+
+        <!-- Gallery Page -->
+        <div id="gallery" class="page">
+            <div class="section-header">
+                <h2>🎥 مكتبة التغطيات السابقة</h2>
+                <div class="section-divider"></div>
+                <p>شاهد بعض المشاريع والعقارات التي قمنا بتغطيتها</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div style="background: linear-gradient(135deg, var(--gold) 0%, var(--dark-gold) 100%); height: 200px; border-radius: 10px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: var(--black); font-size: 3rem;">
+                        🏡
+                    </div>
+                    <h3>فيلا في العليا</h3>
+                    <p>📍 حي العليا - الرياض</p>
+                    <p>📐 المساحة: 500 م²</p>
+                    <p>💰 السعر: 2,500,000 ريال</p>
+                </div>
+
+                <div class="card">
+                    <div style="background: linear-gradient(135deg, var(--gold) 0%, var(--dark-gold) 100%); height: 200px; border-radius: 10px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: var(--black); font-size: 3rem;">
+                        🏢
+                    </div>
+                    <h3>شقق في الملقا</h3>
+                    <p>📍 حي الملقا - الرياض</p>
+                    <p>📐 المساحة: 150 م²</p>
+                    <p>💰 السعر: 650,000 ريال</p>
+                </div>
+
+                <div class="card">
+                    <div style="background: linear-gradient(135deg, var(--gold) 0%, var(--dark-gold) 100%); height: 200px; border-radius: 10px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: var(--black); font-size: 3rem;">
+                        🌍
+                    </div>
+                    <h3>أرض في النرجس</h3>
+                    <p>📍 حي النرجس - الرياض</p>
+                    <p>📐 المساحة: 800 م²</p>
+                    <p>💰 السعر: 1,800,000 ريال</p>
+                </div>
+
+                <div class="card">
+                    <div style="background: linear-gradient(135deg, var(--gold) 0%, var(--dark-gold) 100%); height: 200px; border-radius: 10px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: var(--black); font-size: 3rem;">
+                        🏛️
+                    </div>
+                    <h3>عمارة في الياسمين</h3>
+                    <p>📍 حي الياسمين - الرياض</p>
+                    <p>📐 المساحة: 1200 م²</p>
+                    <p>💰 السعر: 5,000,000 ريال</p>
+                </div>
+
+                <div class="card">
+                    <div style="background: linear-gradient(135deg, var(--gold) 0%, var(--dark-gold) 100%); height: 200px; border-radius: 10px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: var(--black); font-size: 3rem;">
+                        🏪
+                    </div>
+                    <h3>محل تجاري</h3>
+                    <p>📍 طريق الملك فهد - الرياض</p>
+                    <p>📐 المساحة: 300 م²</p>
+                    <p>💰 السعر: 1,200,000 ريال</p>
+                </div>
+
+                <div class="card">
+                    <div style="background: linear-gradient(135deg, var(--gold) 0%, var(--dark-gold) 100%); height: 200px; border-radius: 10px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: var(--black); font-size: 3rem;">
+                        🏡
+                    </div>
+                    <h3>فيلا في المروج</h3>
+                    <p>📍 حي المروج - الرياض</p>
+                    <p>📐 المساحة: 600 م²</p>
+                    <p>💰 السعر: 2,800,000 ريال</p>
+                </div>
+            </div>
+
+            <div class="form-container" style="text-align: center;">
+                <p style="color: var(--text-light); margin-bottom: 1rem;">لديك عقار تريد تسويقه؟</p>
+                <button class="btn btn-primary" onclick="showPage('list-property')">اعرض عقارك الآن</button>
+            </div>
+        </div>
+
+        <!-- Brokers Map Page -->
+        <div id="brokers" class="page">
+            <div class="section-header">
+                <h2>🗺️ خريطة الوسطاء العقاريين</h2>
+                <div class="section-divider"></div>
+                <p>شبكة من الوسطاء المعتمدين من الهيئة العامة للعقار</p>
+            </div>
+
+            <div class="form-container">
+                <h3 style="margin-bottom: 1.5rem;">سجّل كوسيط عقاري</h3>
+                
+                <div class="success-message" id="brokerSuccess">
+                    🎉 تم إرسال طلبك بنجاح! رقم التسجيل: #<span id="brokerRegNum"></span><br>
+                    سيتم التحقق من رخصتك والتواصل معك خلال 48 ساعة.
+                </div>
+
+                <form id="brokerForm" onsubmit="submitBroker(event)">
+                    <div class="form-group">
+                        <label>حالة التسجيل *</label>
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <input type="radio" id="brokerAdd" name="brokerStatus" value="add" checked>
+                                <label for="brokerAdd">إضافة في الخريطة</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="brokerRemove" name="brokerStatus" value="remove">
+                                <label for="brokerRemove">حذف من الخريطة</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="brokerName">اسم الوسيط العقاري *</label>
+                        <input type="text" id="brokerName" required placeholder="الاسم الكامل">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="falLicense">رقم رخصة فال *</label>
+                        <input type="text" id="falLicense" required placeholder="أدخل رقم الرخصة">
+                        <small style="color: var(--text-light)">سيتم التحقق تلقائياً من صحة الرخصة</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="brokerPhone">رقم الجوال *</label>
+                        <input type="tel" id="brokerPhone" required placeholder="05XXXXXXXX" pattern="05[0-9]{8}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="brokerArea">المنطقة *</label>
+                        <select id="brokerArea" required>
+                            <option value="الرياض">الرياض</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>الأحياء (حد أقصى 4 أحياء) *</label>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="dist1" name="brokerDistricts" value="العليا">
+                                <label for="dist1">العليا</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="dist2" name="brokerDistricts" value="الملقا">
+                                <label for="dist2">الملقا</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="dist3" name="brokerDistricts" value="النرجس">
+                                <label for="dist3">النرجس</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="dist4" name="brokerDistricts" value="الياسمين">
+                                <label for="dist4">الياسمين</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="dist5" name="brokerDistricts" value="الربوة">
+                                <label for="dist5">الربوة</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="dist6" name="brokerDistricts" value="المروج">
+                                <label for="dist6">المروج</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="dist7" name="brokerDistricts" value="الصحافة">
+                                <label for="dist7">الصحافة</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="dist8" name="brokerDistricts" value="العقيق">
+                                <label for="dist8">العقيق</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>نوع الاهتمام *</label>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="intVilla" name="brokerInterest" value="فلل">
+                                <label for="intVilla">فلل</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="intApartment" name="brokerInterest" value="شقق">
+                                <label for="intApartment">شقق</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="intLand" name="brokerInterest" value="أراضي">
+                                <label for="intLand">أراضي</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="intBuilding" name="brokerInterest" value="عمائر">
+                                <label for="intBuilding">عمائر</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="intCommercial" name="brokerInterest" value="تجاري">
+                                <label for="intCommercial">تجاري</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <strong>ملاحظة:</strong> بعد الموافقة، ستتم إضافتك في خريطة الوسطاء المعتمدين على Google Maps.
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">إرسال الطلب</button>
+                </form>
+            </div>
+
+            <!-- Sample Brokers -->
+            <div style="margin-top: 3rem;">
+                <h3 style="text-align: center; margin-bottom: 2rem;">وسطاء معتمدون</h3>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="property-icon">👨‍💼</div>
+                        <h3>أحمد العتيبي</h3>
+                        <p>📜 رخصة فال: 12345678</p>
+                        <p>📍 الأحياء: العليا، الملقا، النرجس</p>
+                        <p>🏡 التخصص: فلل وأراضي</p>
+                        <button class="btn btn-primary" style="margin-top: 1rem; width: 100%;">تواصل مع الوسيط</button>
+                    </div>
+
+                    <div class="card">
+                        <div class="property-icon">👨‍💼</div>
+                        <h3>محمد القحطاني</h3>
+                        <p>📜 رخصة فال: 87654321</p>
+                        <p>📍 الأحياء: الياسمين، الربوة</p>
+                        <p>🏢 التخصص: شقق وعمائر</p>
+                        <button class="btn btn-primary" style="margin-top: 1rem; width: 100%;">تواصل مع الوسيط</button>
+                    </div>
+
+                    <div class="card">
+                        <div class="property-icon">👨‍💼</div>
+                        <h3>خالد الدوسري</h3>
+                        <p>📜 رخصة فال: 45678912</p>
+                        <p>📍 الأحياء: المروج، الصحافة</p>
+                        <p>🏪 التخصص: عقارات تجارية</p>
+                        <button class="btn btn-primary" style="margin-top: 1rem; width: 100%;">تواصل مع الوسيط</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Partners Page -->
+        <div id="partners" class="page">
+            <div class="section-header">
+                <h2>🤝 شركاؤنا</h2>
+                <div class="section-divider"></div>
+                <p>نتعاون مع أفضل الجهات لتقديم خدمات متكاملة</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="property-icon">🏦</div>
+                    <h3>بنك التمويل العقاري</h3>
+                    <p>تمويل عقاري بأفضل الأسعار والشروط الميسرة</p>
+                    <p style="color: var(--gold); font-weight: bold; margin-top: 1rem;">خصم 10% على رسوم التمويل</p>
+                </div>
+
+                <div class="card">
+                    <div class="property-icon">🔨</div>
+                    <h3>شركة التشطيبات الحديثة</h3>
+                    <p>تشطيب وترميم العقارات بجودة عالية</p>
+                    <p style="color: var(--gold); font-weight: bold; margin-top: 1rem;">خصم 15% على الأعمال</p>
+                </div>
+
+                <div class="card">
+                    <div class="property-icon">🪑</div>
+                    <h3>معرض الأثاث الفاخر</h3>
+                    <p>أثاث عصري وكلاسيكي بأفضل الأسعار</p>
+                    <p style="color: var(--gold); font-weight: bold; margin-top: 1rem;">خصم 20% لعملائنا</p>
+                </div>
+
+                <div class="card">
+                    <div class="property-icon">📋</div>
+                    <h3>مكتب التقييم العقاري</h3>
+                    <p>تقييم عقاري معتمد من الهيئة</p>
+                    <p style="color: var(--gold); font-weight: bold; margin-top: 1rem;">خصم 25% على التقييم</p>
+                </div>
+
+                <div class="card">
+                    <div class="property-icon">🔒</div>
+                    <h3>شركة الأمن والحراسة</h3>
+                    <p>أنظمة أمنية حديثة للعقارات</p>
+                    <p style="color: var(--gold); font-weight: bold; margin-top: 1rem;">خصم 10% على التركيب</p>
+                </div>
+
+                <div class="card">
+                    <div class="property-icon">🌱</div>
+                    <h3>شركة التنسيق والحدائق</h3>
+                    <p>تصميم وتنفيذ الحدائق والمسابح</p>
+                    <p style="color: var(--gold); font-weight: bold; margin-top: 1rem;">خصم 15% على المشاريع</p>
+                </div>
+            </div>
+
+            <div class="form-container">
+                <h3 style="margin-bottom: 1.5rem; text-align: center;">سجّل اهتمامك للحصول على العروض</h3>
+                
+                <div class="success-message" id="partnerSuccess">
+                    ✅ تم تسجيل اهتمامك! سنتواصل معك قريباً بالعروض والخصومات.
+                </div>
+
+                <form id="partnerForm" onsubmit="submitPartner(event)">
+                    <div class="form-group">
+                        <label for="partnerName">الاسم الكامل *</label>
+                        <input type="text" id="partnerName" required placeholder="أدخل اسمك">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="partnerPhone">رقم الجوال *</label>
+                        <input type="tel" id="partnerPhone" required placeholder="05XXXXXXXX" pattern="05[0-9]{8}">
+                    </div>
+
+                    <div class="form-group">
+                        <label>الخدمات المهتم بها *</label>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="serv1" name="services" value="تمويل">
+                                <label for="serv1">تمويل عقاري</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="serv2" name="services" value="تشطيب">
+                                <label for="serv2">تشطيب وترميم</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="serv3" name="services" value="أثاث">
+                                <label for="serv3">أثاث ومفروشات</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="serv4" name="services" value="تقييم">
+                                <label for="serv4">تقييم عقاري</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="serv5" name="services" value="أمن">
+                                <label for="serv5">أنظمة أمنية</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="serv6" name="services" value="حدائق">
+                                <label for="serv6">تنسيق حدائق</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">إرسال الطلب</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Contact Page -->
+        <div id="contact" class="page">
+            <div class="section-header">
+                <h2>📞 تواصل معنا</h2>
+                <div class="section-divider"></div>
+                <p>نسعد بخدمتك والإجابة على استفساراتك</p>
+            </div>
+
+            <!-- Social Media -->
+            <div class="form-container" style="text-align: center;">
+                <h3 style="margin-bottom: 2rem;">تابعنا على وسائل التواصل</h3>
+                <div class="social-icons" style="justify-content: center;">
+                    <a href="#" class="social-icon" title="واتساب">W</a>
+                    <a href="#" class="social-icon" title="تويتر">X</a>
+                    <a href="#" class="social-icon" title="إنستغرام">I</a>
+                    <a href="#" class="social-icon" title="سناب شات">S</a>
+                    <a href="#" class="social-icon" title="فيسبوك">F</a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="form-container">
+                <h3 style="margin-bottom: 1.5rem;">أرسل لنا رسالة</h3>
+                
+                <div class="success-message" id="contactSuccess">
+                    ✅ تم إرسال رسالتك بنجاح! سنتواصل معك قريباً.
+                </div>
+
+                <form id="contactForm" onsubmit="submitContact(event)">
+                    <div class="form-group">
+                        <label for="contactName">الاسم *</label>
+                        <input type="text" id="contactName" required placeholder="أدخل اسمك">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactPhone">رقم الجوال *</label>
+                        <input type="tel" id="contactPhone" required placeholder="05XXXXXXXX" pattern="05[0-9]{8}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">البريد الإلكتروني (اختياري)</label>
+                        <input type="email" id="contactEmail" placeholder="example@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactSubject">الموضوع *</label>
+                        <select id="contactSubject" required>
+                            <option value="">اختر الموضوع</option>
+                            <option value="استفسار">استفسار عام</option>
+                            <option value="شكوى">شكوى</option>
+                            <option value="اقتراح">اقتراح</option>
+                            <option value="دعم">دعم فني</option>
+                            <option value="شراكة">شراكة</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">الرسالة *</label>
+                        <textarea id="contactMessage" required placeholder="اكتب رسالتك هنا..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Marketing Page -->
+                <div id="promo_prop" class="page">
+
+            <div class="section-header">
+                <h2>🏘️ اعرض عقارك للبيع</h2>
+                <div class="section-divider"></div>
+                <p>املأ البيانات وسنتواصل معك لتسويق عقارك بأفضل طريقة ممكنة</p>
+            </div>
+
+            <div class="form-container">
+                <!-- User Type Selection -->
+                <div id="pp_userTypeSelection">
+                    <div class="form-group">
+                        <label style="font-size: 1.1rem; font-weight: bold; color: var(--black); margin-bottom: 0.5rem; display: block;">من أنت؟ *</label>
+                        <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 1.5rem;">من فضلك اختر الخيار المناسب</p>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item" style="cursor: pointer; transition: all 0.3s;" onclick="selectUserTypePP('owner')">
+                                <input type="radio" id="pp_userOwner" name="pp_userType" value="owner" required>
+                                <label for="pp_userOwner" style="cursor: pointer;">👤 مالك عقار</label>
+                            </div>
+                            <div class="checkbox-item" style="cursor: pointer; transition: all 0.3s;" onclick="selectUserTypePP('broker-with-contract')">
+                                <input type="radio" id="pp_userBrokerWithContract" name="pp_userType" value="broker-with-contract">
+                                <label for="pp_userBrokerWithContract" style="cursor: pointer;">
+                                    🤝 وسيط عقاري
+                                    <small style="display: block; color: #dc3545; font-size: 0.75rem; margin-top: 0.3rem; font-weight: normal;">
+                                        (يتطلب وجود عقد وساطة مع المالك)
+                                    </small>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rejection Message for Broker without Contract -->
+                <div id="pp_brokerRejectionMessage" style="display: none; background: #ffe6e6; border-right: 4px solid #dc3545; padding: 1.5rem; border-radius: 8px; margin: 2rem 0; text-align: center;">
+                    <h3 style="color: #dc3545; margin-bottom: 1rem;">❌ نعتذر منك</h3>
+                    <p style="color: #721c24; font-size: 1.1rem; line-height: 1.8; font-weight: 500;">
+                        <strong>لا يمكن قبول أي عروض عقارية بدون عقد وساطة مع المالك !!</strong>
+                    </p>
+                </div>
+
+                <!-- Property Form (Hidden Initially) -->
+                <div id="pp_propertyFormContainer" style="display: none;">
+                    <div class="success-message" id="pp_propertySuccess">
+                        🎉 تم إرسال طلبك بنجاح! رقم الطلب: #<span id="pp_propertyRequestNum"></span>
+                    </div>
+
+                    <form id="pp_propertyForm" onsubmit="submitPropertyPP(event)">
+                    <div class="form-group">
+                        <label>نوع العقار *</label>
+                        <div class="property-type-group">
+                            <div class="checkbox-item">
+                                <input type="radio" id="pp_villa" name="pp_propertyType" value="villa" required>
+                                <label for="pp_villa">🏡 فيلا</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="pp_duplex" name="pp_propertyType" value="duplex">
+                                <label for="pp_duplex">🏘️ دوبلكس</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="pp_townhouse" name="pp_propertyType" value="townhouse">
+                                <label for="pp_townhouse">🏘️ تاون هاوس</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="pp_apartment" name="pp_propertyType" value="apartment">
+                                <label for="pp_apartment">🏢 شقة</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="pp_floor" name="pp_propertyType" value="floor">
+                                <label for="pp_floor">🏠 دور</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="pp_land-residential" name="pp_propertyType" value="land-residential">
+                                <label for="pp_land-residential"><span style="filter: brightness(1.3) saturate(0.5);">🟫</span> أرض (سكني)</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="pp_land-commercial" name="pp_propertyType" value="land-commercial">
+                                <label for="pp_land-commercial">🟤 أرض (تجاري)</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="pp_land-agricultural" name="pp_propertyType" value="land-agricultural">
+                                <label for="pp_land-agricultural">🟢 أرض (زراعي)</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="pp_building" name="pp_propertyType" value="building">
+                                <label for="pp_building">🏢 عمارة</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="pp_commercial" name="pp_propertyType" value="commercial">
+                                <label for="pp_commercial">🏪 محل تجاري</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="pp_warehouse" name="pp_propertyType" value="warehouse">
+                                <label for="pp_warehouse">📦 مستودع</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="radio" id="pp_farm" name="pp_propertyType" value="farm">
+                                <label for="pp_farm">🌾 مزرعة</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pp_city">المدينة *</label>
+                        <select id="pp_city" required>
+                            <option value="الرياض" selected>الرياض</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pp_district">الحي *</label>
+                        <select id="pp_district" required>
+                            <option value="">اختر الحي</option>
+                            <option value="العليا">العليا</option>
+                            <option value="الملقا">الملقا</option>
+                            <option value="النرجس">النرجس</option>
+                            <option value="الياسمين">الياسمين</option>
+                            <option value="الربوة">الربوة</option>
+                            <option value="المروج">المروج</option>
+                            <option value="الصحافة">الصحافة</option>
+                            <option value="النخيل">النخيل</option>
+                            <option value="الورود">الورود</option>
+                            <option value="الريان">الريان</option>
+                            <option value="الفلاح">الفلاح</option>
+                            <option value="العقيق">العقيق</option>
+                            <option value="المحمدية">المحمدية</option>
+                            <option value="الشفا">الشفا</option>
+                            <option value="الروضة">الروضة</option>
+                            <option value="قرطبة">قرطبة</option>
+                            <option value="الغدير">الغدير</option>
+                            <option value="السليمانية">السليمانية</option>
+                            <option value="الملز">الملز</option>
+                            <option value="المرسلات">المرسلات</option>
+                            <option value="النسيم الشرقي">النسيم الشرقي</option>
+                            <option value="النسيم الغربي">النسيم الغربي</option>
+                            <option value="الصفا">الصفا</option>
+                            <option value="النهضة">النهضة</option>
+                            <option value="الوادي">الوادي</option>
+                            <option value="السويدي">السويدي</option>
+                            <option value="الشميسي">الشميسي</option>
+                            <option value="المنصورة">المنصورة</option>
+                            <option value="الفيصلية">الفيصلية</option>
+                            <option value="الخالدية">الخالدية</option>
+                            <option value="الرائد">الرائد</option>
+                            <option value="الندى">الندى</option>
+                            <option value="الحمراء">الحمراء</option>
+                            <option value="الرحمانية">الرحمانية</option>
+                            <option value="عرقة">عرقة</option>
+                            <option value="الدار البيضاء">الدار البيضاء</option>
+                            <option value="الرمال">الرمال</option>
+                            <option value="المنار">المنار</option>
+                            <option value="الرفيعة">الرفيعة</option>
+                            <option value="الأندلس">الأندلس</option>
+                            <option value="المعذر">المعذر</option>
+                            <option value="الخزان">الخزان</option>
+                            <option value="الدريهمية">الدريهمية</option>
+                            <option value="العارض">العارض</option>
+                            <option value="اليرموك">اليرموك</option>
+                            <option value="المصيف">المصيف</option>
+                            <option value="القيروان">القيروان</option>
+                            <option value="الأزدهار">الأزدهار</option>
+                            <option value="الفاروق">الفاروق</option>
+                            <option value="الواحة">الواحة</option>
+                            <option value="الرمانة">الرمانة</option>
+                            <option value="الغنامية">الغنامية</option>
+                            <option value="السلام">السلام</option>
+                            <option value="طويق">طويق</option>
+                            <option value="المونسية">المونسية</option>
+                            <option value="الصناعية">الصناعية</option>
+                            <option value="الشهداء">الشهداء</option>
+                            <option value="الفوطة">الفوطة</option>
+                            <option value="لبن">لبن</option>
+                            <option value="الجزيرة">الجزيرة</option>
+                            <option value="المعيزيلة">المعيزيلة</option>
+                            <option value="أم الحمام الشرقي">أم الحمام الشرقي</option>
+                            <option value="أم الحمام الغربي">أم الحمام الغربي</option>
+                            <option value="الفيحاء">الفيحاء</option>
+                            <option value="الوشم">الوشم</option>
+                            <option value="الضباط">الضباط</option>
+                            <option value="الموسى">الموسى</option>
+                            <option value="العود">العود</option>
+                            <option value="الريف">الريف</option>
+                            <option value="البديعة">البديعة</option>
+                            <option value="حطين">حطين</option>
+                            <option value="المغرزات">المغرزات</option>
+                            <option value="الربيع">الربيع</option>
+                            <option value="العزيزية">العزيزية</option>
+                            <option value="المنفوحة">المنفوحة</option>
+                            <option value="الشعلان">الشعلان</option>
+                            <option value="ظهرة لبن">ظهرة لبن</option>
+                            <option value="الديرة">الديرة</option>
+                            <option value="منفوحة الجديدة">منفوحة الجديدة</option>
+                            <option value="الدحو">الدحو</option>
+                            <option value="المصانع">المصانع</option>
+                            <option value="المنصورية">المنصورية</option>
+                            <option value="السعادة">السعادة</option>
+                            <option value="نمار">نمار</option>
+                            <option value="العريجاء">العريجاء</option>
+                            <option value="الحاير">الحاير</option>
+                            <option value="عريض">عريض</option>
+                            <option value="القدس">القدس</option>
+                            <option value="غرناطة">غرناطة</option>
+                            <option value="الرمال الذهبية">الرمال الذهبية</option>
+                            <option value="التعاون">التعاون</option>
+                            <option value="الحزم">الحزم</option>
+                            <option value="المهدية">المهدية</option>
+                            <option value="الملك فهد">الملك فهد</option>
+                            <option value="الملك عبدالله">الملك عبدالله</option>
+                            <option value="المعذر الشمالي">المعذر الشمالي</option>
+                            <option value="الإسكان">الإسكان</option>
+                            <option value="القرى">القرى</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pp_area">المساحة (بالمتر المربع) *</label>
+                        <input type="number" id="pp_area" required placeholder="مثال: 500" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pp_priceFrom">سوم العقار (ريال)</label>
+                        <input type="number" id="pp_priceFrom" placeholder="مثال: 1000000" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pp_priceTo">سعر البيع (ريال) *</label>
+                        <input type="number" id="pp_priceTo" required placeholder="مثال: 1500000" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <div class="form-group">
+                        <label>📊 نوع التسويق *</label>
+                        <div class="checkbox-group" style="grid-template-columns: 1fr 1fr;">
+                            <div class="checkbox-item" onclick="selectFeeTypePP('commission')">
+                                <input type="radio" id="pp_feeCommission" name="pp_feeType" value="commission" required>
+                                <label for="pp_feeCommission">عمولة التسويق</label>
+                            </div>
+                            <div class="checkbox-item" onclick="selectFeeTypePP('brokerFee')">
+                                <input type="radio" id="pp_feeBroker" name="pp_feeType" value="brokerFee">
+                                <label for="pp_feeBroker">نسبة السعي</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Commission Select (hidden by default) -->
+                    <div class="form-group" id="pp_commissionField" style="display: none;">
+                        <label for="pp_commission">اختر نسبة عمولة التسويق *</label>
+                        <select id="pp_commission">
+                            <option value="">اختر النسبة</option>
+                            <option value="1%">1%</option>
+                            <option value="1.5%">1.5%</option>
+                            <option value="2%">2%</option>
+                            <option value="2.5%">2.5%</option>
+                            <option value="مبلغ ثابت">مبلغ ثابت</option>
+                        </select>
+                        <small style="color: #dc3545; font-weight: 600; display: block; margin-top: 0.5rem; line-height: 1.6; font-size: 0.75rem;">
+                            مبلغ ( عمولة التسويق ) يتم الاتفاق عليه لاحقاً يدفع مرة واحدة فقط ويكون البيع مباشرة من المالك ولا لنا الحق بالمطالبة بالسعي
+                        </small>
+                    </div>
+
+                    <!-- Broker Fee Select (hidden by default) -->
+                    <div class="form-group" id="pp_brokerFeeField" style="display: none;">
+                        <label for="pp_brokerFee">اختر نسبة السعي *</label>
+                        <select id="pp_brokerFee">
+                            <option value="">اختر النسبة</option>
+                            <option value="2.5%">2.5%</option>
+                            <option value="5%">5%</option>
+                        </select>
+                        <small style="color: #dc3545; font-weight: 600; display: block; margin-top: 0.5rem; line-height: 1.6; font-size: 0.75rem;">
+                            يتطلب وجود عقد وساطة لتكملة الإجراءات النظامية من الهيئة العامة للعقار بخطوات بسيطة
+                        </small>
+                    </div>
+
+                    <div class="form-group" id="pp_evaluationField">
+                        <label>قيّم عقارك (اختياري)</label>
+                        <div class="radio-group">
+                            <div class="radio-item">
+                                <input type="radio" id="pp_evalYes" name="pp_evaluation" value="yes" onchange="toggleEvaluationWarningPP(true)">
+                                <label for="pp_evalYes">نعم، أرغب في تقييم عقاري</label>
+                            </div>
+                            <div class="radio-item">
+                                <input type="radio" id="pp_evalNo" name="pp_evaluation" value="no" checked onchange="toggleEvaluationWarningPP(false)">
+                                <label for="pp_evalNo">لا حاجة</label>
+                            </div>
+                        </div>
+                        <div id="pp_evaluationWarning" style="display: none; background: #ffe6e6; border-right: 4px solid #dc3545; padding: 1rem; border-radius: 8px; margin-top: 1rem;">
+                            <strong style="color: #dc3545;">⚠️ تنبيه:</strong><br>
+                            <span style="color: #721c24; font-size: 0.9rem; line-height: 1.6;">
+                                سيتم رفع طلب لشركات التقييم العقاري وسيتم التواصل معك من قبل شركة التقييم.<br>
+                                <strong>علماً أن الخدمة لها مقابل مالي سيتم تحديده لاحقاً بالتنسيق مع شركة التقييم.</strong>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="form-group" id="pp_adLicenseField" style="display: none;">
+                        <label for="pp_adLicense">📋 رقم الترخيص الإعلاني *</label>
+                        <input type="number" id="pp_adLicense" placeholder="هنا أدخل رقم الترخيص الإعلاني مع المالك" inputmode="numeric" pattern="[0-9]*">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pp_ownerPhone" id="pp_ownerPhoneLabel">رقم التواصل *</label>
+                        <input type="tel" id="pp_ownerPhone" required placeholder="05XXXXXXXX" pattern="05[0-9]{8}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pp_notes">ملاحظات إضافية</label>
+                        <textarea id="pp_notes" placeholder="أضف أي ملاحظات أو تفاصيل إضافية..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>صور العقار (اختياري)</label>
+                        <div class="file-upload" onclick="document.getElementById('pp_propertyImages').click()">
+                            <input type="file" id="pp_propertyImages" accept="image/*" multiple>
+                            <p>📷 اضغط لرفع الصور</p>
+                            <small style="color: var(--text-light)">يمكنك رفع عدة صور</small>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <strong>متطلبات نظامية:</strong> سيتطلب منك توقيع عقد وساطة وتقديم المستندات اللازمة قبل نشر العقار.
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">إرسال الطلب</button>
+                </form>
+            </div>
+        </div>
+
+
+
+        <!-------------->
+
+        <!-- Suggestion Page -->
+        <div id="suggestion" class="page">
+            <div class="section-header">
+                <h2>💡 لدي اقتراح</h2>
+                <div class="section-divider"></div>
+                <p>نقدر أفكارك ومقترحاتك لتطوير خدماتنا</p>
+            </div>
+
+            <div class="form-container">
+                <div class="success-message" id="suggestionSuccess">
+                    🎉 شكراً لك على تقديم الاقتراح!<br><br>
+                    <strong>نقدر الوقت الذي قضيته لمشاركة فكرتك</strong><br><br>
+                    رقم الاقتراح: <strong>#<span id="suggestionNum"></span></strong>
+                </div>
+
+                <form id="suggestionForm" onsubmit="submitSuggestion(event)">
+                    <div class="form-group">
+                        <label for="suggestionTitle">عنوان الاقتراح *</label>
+                        <input type="text" id="suggestionTitle" required placeholder="اكتب عنواناً مختصراً للاقتراح">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="suggestionText">نص الاقتراح *</label>
+                        <textarea id="suggestionText" required placeholder="اكتب تفاصيل اقتراحك هنا..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="suggestionName">الاسم *</label>
+                        <input type="text" id="suggestionName" required placeholder="أدخل اسمك">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="suggestionPhone">رقم للتواصل *</label>
+                        <input type="tel" id="suggestionPhone" required placeholder="05XXXXXXXX" pattern="05[0-9]{8}">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">إرسال الاقتراح</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h3>عبدالإله المانع</h3>
+                <p>منصة عقارية متكاملة ومرخصة</p>
+                <p style="margin-top: 1rem;">📜 مرخص من الهيئة العامة للعقار</p>
+                <p>📺 مرخص من هيئة الإعلام المرئي والمسموع</p>
+            </div>
+
+            <div>
+                <h3>روابط سريعة</h3>
+                <ul class="footer-links">
+                    <li><a href="#" onclick="showPage('home')">الرئيسية</a></li>
+                    <li><a href="#" onclick="showPage('interest')">سجّل اهتمامك</a></li>
+                    <li><a href="#" onclick="showPage('list-property')">اعرض عقارك</a></li>
+                    <li><a href="#" onclick="showPage('request-property')">اطلب عقارك</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>خدماتنا</h3>
+                <ul class="footer-links">
+                    <li><a href="#" onclick="showPage('gallery')">معرض الأعمال</a></li>
+                    <li><a href="#" onclick="showPage('brokers')">خريطة الوسطاء</a></li>
+                    <li><a href="#" onclick="showPage('partners')">شركاؤنا</a></li>
+                    <li><a href="#" onclick="showPage('contact')">تواصل معنا</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>تواصل معنا</h3>
+                <p>📱 الجوال: 0534435333</p>
+                <p>✉️ البريد: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="9ef7f0f8f1defff2f3fff0fbadb0fdf1f3">[email&#160;protected]</a></p>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">W</a>
+                    <a href="#" class="social-icon">X</a>
+                    <a href="#" class="social-icon">I</a>
+                    <a href="#" class="social-icon">S</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© 2025 عبدالإله المانع - جميع الحقوق محفوظة</p>
+            <p style="margin-top: 0.5rem;">
+                <a href="#" style="color: var(--gold); text-decoration: none;">سياسة الخصوصية</a> | 
+                <a href="#" style="color: var(--gold); text-decoration: none;">الشروط والأحكام</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation
+        function showPage(pageId) {
+            console.log('🔍 Attempting to show page:', pageId);
+            // Hide the home page when navigating to other pages
+            if (pageId !== 'home' && document.getElementById('home')) {
+                document.getElementById('home').classList.remove('active');
+            }
+            // Hide all pages
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected page
+            const targetPage = document.getElementById(pageId);
+            if (!targetPage) {
+                console.error('❌ Page not found:', pageId);
+                alert('خطأ: الصفحة غير موجودة - ' + pageId);
+                return;
+            }
+            
+            targetPage.classList.add('active');
+            console.log('✅ Page shown successfully:', pageId);
+            
+            // Reset list-property page to show user type selection
+            if (pageId === 'list-property') {
+                resetPropertyPage();
+            }
+
+            // Reset request-property page to show user type selection
+            if (pageId === 'request-property') {
+                resetPropertyPageRP();
+            }
+
+            // Reset promo_prop page to show user type selection
+            if (pageId === 'promo_prop') {
+                resetPropertyPagePP();
+            }
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+            
+            // Close mobile menu if open
+            const navMenu = document.getElementById('navMenu');
+            if (navMenu) {
+                navMenu.classList.remove('active');
+            }
+        }
+
+        function resetPropertyPage() {
+            const userTypeSelection = document.getElementById('userTypeSelection');
+            const propertyFormContainer = document.getElementById('propertyFormContainer');
+            const brokerRejectionMessage = document.getElementById('brokerRejectionMessage');
+            const adLicenseField = document.getElementById('adLicenseField');
+            const adLicenseInput = document.getElementById('adLicense');
+            
+            // Show user type selection
+            if (userTypeSelection) userTypeSelection.style.display = 'block';
+            
+            // Hide form and messages
+            if (propertyFormContainer) propertyFormContainer.style.display = 'none';
+            if (brokerRejectionMessage) brokerRejectionMessage.style.display = 'none';
+            if (adLicenseField) adLicenseField.style.display = 'none';
+            if (adLicenseInput) adLicenseInput.required = false;
+            
+            // Reset radio buttons
+            const radioButtons = document.querySelectorAll('input[name="userType"]');
+            radioButtons.forEach(radio => radio.checked = false);
+        }
+
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('active');
+        }
+
+        // Form Submissions
+        function submitInterest(event) {
+            event.preventDefault();
+            const regNum = Math.floor(Math.random() * 10000) + 1000;
+            document.getElementById('interestRegNum').textContent = regNum;
+            const successMsg = document.getElementById('interestSuccess');
+            successMsg.classList.add('show');
+            document.getElementById('interestForm').reset();
+            setTimeout(() => successMsg.classList.remove('show'), 10000);
+            return false;
+        }
+
+        function submitProperty(event) {
+            event.preventDefault();
+            const requestNum = Math.floor(Math.random() * 10000) + 1000;
+            document.getElementById('propertyRequestNum').textContent = requestNum;
+            const successMsg = document.getElementById('propertySuccess');
+            successMsg.classList.add('show');
+            document.getElementById('propertyForm').reset();
+            setTimeout(() => successMsg.classList.remove('show'), 8000);
+            return false;
+        }
+
+        function submitBroker(event) {
+            event.preventDefault();
+            const regNum = Math.floor(Math.random() * 10000) + 1000;
+            document.getElementById('brokerRegNum').textContent = regNum;
+            const successMsg = document.getElementById('brokerSuccess');
+            successMsg.classList.add('show');
+            document.getElementById('brokerForm').reset();
+            setTimeout(() => successMsg.classList.remove('show'), 8000);
+            return false;
+        }
+
+        function submitPartner(event) {
+            event.preventDefault();
+            const successMsg = document.getElementById('partnerSuccess');
+            successMsg.classList.add('show');
+            document.getElementById('partnerForm').reset();
+            setTimeout(() => successMsg.classList.remove('show'), 5000);
+            return false;
+        }
+
+        function submitContact(event) {
+            event.preventDefault();
+            const successMsg = document.getElementById('contactSuccess');
+            successMsg.classList.add('show');
+            document.getElementById('contactForm').reset();
+            setTimeout(() => successMsg.classList.remove('show'), 5000);
+            return false;
+        }
+
+        // Toggle Offers Location sub-options
+        function toggleOffersLocation() {
+            const offersCheckbox = document.getElementById('offers');
+            const locationGroup = document.getElementById('offersLocationGroup');
+            if (offersCheckbox.checked) {
+                locationGroup.style.display = 'block';
+            } else {
+                locationGroup.style.display = 'none';
+                // Uncheck all location options
+                document.querySelectorAll('input[name="offersLocation"]').forEach(cb => cb.checked = false);
+            }
+        }
+
+        // Submit Marketing Form (Simplified)
+        function submitMarketing(event) {
+            event.preventDefault();
+            const regNum = Math.floor(Math.random() * 10000) + 1000;
+            document.getElementById('marketingRegNum').textContent = regNum;
+            const successMsg = document.getElementById('marketingSuccess');
+            successMsg.classList.add('show');
+            document.getElementById('marketingForm').reset();
+            setTimeout(() => successMsg.classList.remove('show'), 8000);
+            return false;
+        }
+
+        // Submit Suggestion Form
+        function submitSuggestion(event) {
+            event.preventDefault();
+            
+            // Generate random suggestion number
+            const suggestionNum = Math.floor(Math.random() * 90000) + 10000;
+            document.getElementById('suggestionNum').textContent = suggestionNum;
+            
+            // Get form data
+            const title = document.getElementById('suggestionTitle').value;
+            const text = document.getElementById('suggestionText').value;
+            const name = document.getElementById('suggestionName').value;
+            const phone = document.getElementById('suggestionPhone').value;
+            
+            // Prepare WhatsApp message
+            const whatsappMessage = `🌟 *اقتراح جديد* 🌟%0A%0A` +
+                `📋 *رقم الاقتراح:* #${suggestionNum}%0A%0A` +
+                `📌 *العنوان:* ${encodeURIComponent(title)}%0A%0A` +
+                `💡 *التفاصيل:*%0A${encodeURIComponent(text)}%0A%0A` +
+                `👤 *الاسم:* ${encodeURIComponent(name)}%0A` +
+                `📱 *رقم التواصل:* ${phone}`;
+            
+            // Show success message
+            const successMsg = document.getElementById('suggestionSuccess');
+            successMsg.classList.add('show');
+            document.getElementById('suggestionForm').reset();
+            
+            // Send to WhatsApp after 1 second
+            setTimeout(() => {
+                window.open(`https://wa.me/966XXXXXXXXX?text=${whatsappMessage}`, '_blank');
+            }, 1000);
+            
+            // Hide success message after 8 seconds
+            setTimeout(() => successMsg.classList.remove('show'), 8000);
+            
+            return false;
+        }
+
+        // Check Subscription Status
+        let currentCheckPhone = '';
+        function checkSubscription(event) {
+            event.preventDefault();
+            const phone = document.getElementById('checkPhone').value;
+            currentCheckPhone = phone;
+            
+            // Simulate checking subscription status
+            // In production, this would be an actual API call
+            const isSubscribed = Math.random() > 0.5; // Random for demo
+            
+            const resultDiv = document.getElementById('subscriptionCheckResult');
+            const unsubSection = document.getElementById('unsubscribeSection');
+            
+            if (isSubscribed) {
+                // Phone is subscribed
+                resultDiv.innerHTML = `
+                    <div class="success-message show" style="background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);">
+                        ✅ <strong>حالة الاشتراك: فعال</strong><br><br>
+                        رقمك <strong>${phone}</strong> مسجل في قائمة الاهتمام<br>
+                        وستصلك الإشعارات بانتظام
+                    </div>
+                `;
+                unsubSection.style.display = 'block';
+            } else {
+                // Phone is not subscribed
+                resultDiv.innerHTML = `
+                    <div class="info-box" style="background: #f8d7da; border-right: 4px solid #dc3545; padding: 1rem; border-radius: 8px;">
+                        ❌ <strong>حالة الاشتراك: غير فعال</strong><br><br>
+                        رقمك <strong>${phone}</strong> غير مسجل في قائمة الاهتمام<br><br>
+                        <button onclick="showPage('interest')" class="btn btn-primary" style="margin-top: 0.5rem;">
+                            سجّل اهتمامك الآن
+                        </button>
+                    </div>
+                `;
+                unsubSection.style.display = 'none';
+            }
+            
+            resultDiv.style.display = 'block';
+            return false;
+        }
+
+        // Toggle Evaluation Warning
+        function toggleEvaluationWarning(show) {
+            const warningDiv = document.getElementById('evaluationWarning');
+            if (warningDiv) {
+                warningDiv.style.display = show ? 'block' : 'none';
+            }
+        }
+
+        // Select Fee Type (Commission vs Broker Fee)
+        function selectFeeType(type) {
+            const commissionField = document.getElementById('commissionField');
+            const brokerFeeField = document.getElementById('brokerFeeField');
+            const commissionSelect = document.getElementById('commission');
+            const brokerFeeSelect = document.getElementById('brokerFee');
+
+            // Hide both and reset
+            commissionField.style.display = 'none';
+            brokerFeeField.style.display = 'none';
+            commissionSelect.required = false;
+            brokerFeeSelect.required = false;
+            commissionSelect.value = '';
+            brokerFeeSelect.value = '';
+
+            if (type === 'commission') {
+                commissionField.style.display = 'block';
+                commissionSelect.required = true;
+            } else if (type === 'brokerFee') {
+                brokerFeeField.style.display = 'block';
+                brokerFeeSelect.required = true;
+            }
+        }
+
+        // Select User Type for Buy Request
+        // Select User Type for Property Listing
+        function selectUserType(type) {
+            const userTypeSelection = document.getElementById('userTypeSelection');
+            const propertyFormContainer = document.getElementById('propertyFormContainer');
+            const brokerRejectionMessage = document.getElementById('brokerRejectionMessage');
+            const adLicenseField = document.getElementById('adLicenseField');
+            const adLicenseInput = document.getElementById('adLicense');
+            const evaluationField = document.getElementById('evaluationField');
+            const ownerPhoneLabel = document.getElementById('ownerPhoneLabel');
+
+            // Hide all first
+            propertyFormContainer.style.display = 'none';
+            brokerRejectionMessage.style.display = 'none';
+            if (adLicenseField) adLicenseField.style.display = 'none';
+            if (adLicenseInput) adLicenseInput.required = false;
+            if (evaluationField) evaluationField.style.display = 'block'; // Show by default
+
+            if (type === 'owner') {
+                // Show form for owner with evaluation field
+                userTypeSelection.style.display = 'none';
+                propertyFormContainer.style.display = 'block';
+                if (evaluationField) evaluationField.style.display = 'block';
+                if (ownerPhoneLabel) ownerPhoneLabel.textContent = 'رقم التواصل *';
+            } else if (type === 'broker-with-contract') {
+                // Show form with license field for broker with contract, hide evaluation
+                userTypeSelection.style.display = 'none';
+                propertyFormContainer.style.display = 'block';
+                if (adLicenseField) {
+                    adLicenseField.style.display = 'block';
+                    if (adLicenseInput) adLicenseInput.required = true;
+                }
+                if (evaluationField) evaluationField.style.display = 'none'; // Hide for brokers
+                if (ownerPhoneLabel) ownerPhoneLabel.textContent = 'رقم التواصل *';
+            } else if (type === 'trader') {
+                // Show form for trader
+                userTypeSelection.style.display = 'none';
+                propertyFormContainer.style.display = 'block';
+                if (evaluationField) evaluationField.style.display = 'block';
+                if (ownerPhoneLabel) ownerPhoneLabel.textContent = 'رقم التواصل *';
+            } else if (type === 'broker-no-contract') {
+                // Show rejection message
+                userTypeSelection.style.display = 'none';
+                brokerRejectionMessage.style.display = 'block';
+            }
+        }
+
+        // Submit Request Property Form (Simple Version)
+        function submitRequestProperty(event) {
+            event.preventDefault();
+            const regNum = Math.floor(Math.random() * 10000) + 1000;
+            document.getElementById('requestPropertyRequestNum').textContent = regNum;
+            const successMsg = document.getElementById('requestPropertySuccess');
+            successMsg.classList.add('show');
+            document.getElementById('requestPropertyForm').reset();
+            setTimeout(() => successMsg.classList.remove('show'), 8000);
+            return false;
+        }
+
+        // Unsubscribe Number
+        function unsubscribeNumber() {
+            if (!currentCheckPhone) return;
+            
+            const phone = currentCheckPhone;
+            
+            // Prepare WhatsApp message
+            const whatsappMessage = `🔴 *طلب إلغاء اشتراك*%0A%0A` +
+                `📱 *رقم الجوال:* ${phone}%0A%0A` +
+                `يُرجى حذف هذا الرقم من قائمة تسجيل الاهتمام`;
+            
+            // Show success popup
+            const resultDiv = document.getElementById('subscriptionCheckResult');
+            resultDiv.innerHTML = `
+                <div class="success-message show" style="background: linear-gradient(135deg, #ff6b6b 0%, #c92a2a 100%);">
+                    ✅ <strong>تم استقبال طلبك</strong><br><br>
+                    سيتم حذف رقمك <strong>${phone}</strong> من قائمة تسجيل الاهتمام<br><br>
+                    <em>يؤسفنا رؤيتك تغادر</em> 😔
+                </div>
+            `;
+            
+            document.getElementById('unsubscribeSection').style.display = 'none';
+            document.getElementById('checkSubscriptionForm').reset();
+            currentCheckPhone = '';
+            
+            // Send WhatsApp notification
+            setTimeout(() => {
+                const cancelMessage = `نأسف لرؤيتك تغادر 🏡%0A%0A` +
+                    `تم إلغاء رقمك *${phone}* من قائمة تسجيل الاهتمام بنجاح.%0A%0A` +
+                    `نتمنى أن نراك مجدداً! في حال رغبتك بالعودة، يمكنك التسجيل في أي وقت.%0A%0A` +
+                    `شكراً لك ✨`;
+                window.open(`https://wa.me/${phone.replace('0', '966')}?text=${cancelMessage}`, '_blank');
+            }, 1000);
+        }
+
+        // Checkbox limit for broker districts
+        const districtCheckboxes = document.querySelectorAll('input[name="brokerDistricts"]');
+        districtCheckboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                const checkedCount = document.querySelectorAll('input[name="brokerDistricts"]:checked').length;
+                if (checkedCount > 4) {
+                    this.checked = false;
+                    alert('يمكنك اختيار 4 أحياء كحد أقصى');
+                }
+            });
+        });
+
+        // Animated Counter for Stats
+        let counterAnimated = false;
+
+        function animateCounter(element, target) {
+            const duration = 2000; // 2 seconds
+            const increment = target / (duration / 16); // 60fps
+            let current = 0;
+
+            const updateCounter = () => {
+                current += increment;
+                if (current < target) {
+                    element.textContent = Math.floor(current) + '+';
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.textContent = target + '+';
+                }
+            };
+
+            updateCounter();
+        }
+
+        // Intersection Observer to trigger animation when stats are visible
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !counterAnimated) {
+                    counterAnimated = true;
+                    
+                    // Animate all stat numbers
+                    const statNumbers = document.querySelectorAll('.stat-number');
+                    statNumbers.forEach(stat => {
+                        const target = parseInt(stat.getAttribute('data-target'));
+                        animateCounter(stat, target);
+                    });
+                }
+            });
+        }, { threshold: 0.5 }); // Trigger when 50% of stats section is visible
+
+        // Observe the stats section
+        const statsSection = document.getElementById('statsSection');
+        if (statsSection) {
+            statsObserver.observe(statsSection);
+        }
+
+        // Reset counter animation when returning to home page
+        window.addEventListener('load', function() {
+            const originalShowPage = window.showPage;
+            window.showPage = function(pageId) {
+                originalShowPage(pageId);
+                if (pageId === 'home') {
+                    counterAnimated = false;
+                    // Reset numbers to 0
+                    setTimeout(() => {
+                        document.querySelectorAll('.stat-number').forEach(stat => {
+                            stat.textContent = '0+';
+                        });
+                        // Re-observe to trigger animation again
+                        if (statsSection) {
+                            statsObserver.observe(statsSection);
+                        }
+                    }, 100);
+                }
+            };
+        });
+
+        // Smooth scroll - only for anchors without onclick
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            if (!anchor.getAttribute('onclick')) {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                });
+            }
+        });
+
+        // Custom Autocomplete for clientArea
+        document.addEventListener('DOMContentLoaded', function() {
+            const cities = [
+                {name: "الأفلاج", region: "منطقة الرياض"},
+                {name: "الدرعية", region: "منطقة الرياض"},
+                {name: "الدوادمي", region: "منطقة الرياض"},
+                {name: "الرياض", region: "منطقة الرياض"},
+                {name: "الزلفي", region: "منطقة الرياض"},
+                {name: "السليل", region: "منطقة الرياض"},
+                {name: "ثادق", region: "منطقة الرياض"},
+                {name: "حريملاء", region: "منطقة الرياض"},
+                {name: "الحريق", region: "منطقة الرياض"},
+                {name: "حوطة بني تميم", region: "منطقة الرياض"},
+                {name: "الخرج", region: "منطقة الرياض"},
+                {name: "ضرما", region: "منطقة الرياض"},
+                {name: "رماح", region: "منطقة الرياض"},
+                {name: "شقراء", region: "منطقة الرياض"},
+                {name: "عفيف", region: "منطقة الرياض"},
+                {name: "الغاط", region: "منطقة الرياض"},
+                {name: "القويعية", region: "منطقة الرياض"},
+                {name: "المجمعة", region: "منطقة الرياض"},
+                {name: "المزاحمية", region: "منطقة الرياض"},
+                {name: "وادي الدواسر", region: "منطقة الرياض"},
+                {name: "أضم", region: "منطقة مكة المكرمة"},
+                {name: "تربة", region: "منطقة مكة المكرمة"},
+                {name: "جدة", region: "منطقة مكة المكرمة"},
+                {name: "الجموم", region: "منطقة مكة المكرمة"},
+                {name: "خليص", region: "منطقة مكة المكرمة"},
+                {name: "الخرمة", region: "منطقة مكة المكرمة"},
+                {name: "رابغ", region: "منطقة مكة المكرمة"},
+                {name: "رنية", region: "منطقة مكة المكرمة"},
+                {name: "الطائف", region: "منطقة مكة المكرمة"},
+                {name: "القنفذة", region: "منطقة مكة المكرمة"},
+                {name: "الكامل", region: "منطقة مكة المكرمة"},
+                {name: "الليث", region: "منطقة مكة المكرمة"},
+                {name: "مكة المكرمة", region: "منطقة مكة المكرمة"},
+                {name: "ميسان", region: "منطقة مكة المكرمة"},
+                {name: "الموية", region: "منطقة مكة المكرمة"},
+                {name: "الأحساء", region: "المنطقة الشرقية"},
+                {name: "بقيق", region: "المنطقة الشرقية"},
+                {name: "الجبيل", region: "المنطقة الشرقية"},
+                {name: "حفر الباطن", region: "المنطقة الشرقية"},
+                {name: "الخبر", region: "المنطقة الشرقية"},
+                {name: "الخفجي", region: "المنطقة الشرقية"},
+                {name: "الدمام", region: "المنطقة الشرقية"},
+                {name: "الظهران", region: "المنطقة الشرقية"},
+                {name: "قرية العليا", region: "المنطقة الشرقية"},
+                {name: "القطيف", region: "المنطقة الشرقية"},
+                {name: "النعيرية", region: "المنطقة الشرقية"},
+                {name: "رأس تنورة", region: "المنطقة الشرقية"},
+                {name: "بدر", region: "منطقة المدينة المنورة"},
+                {name: "الحناكية", region: "منطقة المدينة المنورة"},
+                {name: "خيبر", region: "منطقة المدينة المنورة"},
+                {name: "العلا", region: "منطقة المدينة المنورة"},
+                {name: "المدينة المنورة", region: "منطقة المدينة المنورة"},
+                {name: "المهد", region: "منطقة المدينة المنورة"},
+                {name: "وادي الفرع", region: "منطقة المدينة المنورة"},
+                {name: "ينبع", region: "منطقة المدينة المنورة"},
+                {name: "الأسياح", region: "منطقة القصيم"},
+                {name: "البدائع", region: "منطقة القصيم"},
+                {name: "البكيرية", region: "منطقة القصيم"},
+                {name: "بريدة", region: "منطقة القصيم"},
+                {name: "رياض الخبراء", region: "منطقة القصيم"},
+                {name: "الرس", region: "منطقة القصيم"},
+                {name: "ضرية", region: "منطقة القصيم"},
+                {name: "الشماسية", region: "منطقة القصيم"},
+                {name: "عقلة الصقور", region: "منطقة القصيم"},
+                {name: "عنيزة", region: "منطقة القصيم"},
+                {name: "عيون الجواء", region: "منطقة القصيم"},
+                {name: "المذنب", region: "منطقة القصيم"},
+                {name: "النبهانية", region: "منطقة القصيم"},
+                {name: "أبها", region: "منطقة عسير"},
+                {name: "أحد رفيدة", region: "منطقة عسير"},
+                {name: "بارق", region: "منطقة عسير"},
+                {name: "البرك", region: "منطقة عسير"},
+                {name: "بلقرن", region: "منطقة عسير"},
+                {name: "بيشة", region: "منطقة عسير"},
+                {name: "تثليث", region: "منطقة عسير"},
+                {name: "تنومة", region: "منطقة عسير"},
+                {name: "خميس مشيط", region: "منطقة عسير"},
+                {name: "رجال ألمع", region: "منطقة عسير"},
+                {name: "سراة عبيدة", region: "منطقة عسير"},
+                {name: "ظهران الجنوب", region: "منطقة عسير"},
+                {name: "محايل عسير", region: "منطقة عسير"},
+                {name: "المجاردة", region: "منطقة عسير"},
+                {name: "النماص", region: "منطقة عسير"},
+                {name: "أملج", region: "منطقة تبوك"},
+                {name: "البدع", region: "منطقة تبوك"},
+                {name: "تبوك", region: "منطقة تبوك"},
+                {name: "تيماء", region: "منطقة تبوك"},
+                {name: "حقل", region: "منطقة تبوك"},
+                {name: "ضباء", region: "منطقة تبوك"},
+                {name: "الوجه", region: "منطقة تبوك"},
+                {name: "بقعاء", region: "منطقة حائل"},
+                {name: "الحائط", region: "منطقة حائل"},
+                {name: "حائل", region: "منطقة حائل"},
+                {name: "سميراء", region: "منطقة حائل"},
+                {name: "السليمي", region: "منطقة حائل"},
+                {name: "الشملي", region: "منطقة حائل"},
+                {name: "الشنان", region: "منطقة حائل"},
+                {name: "الغزالة", region: "منطقة حائل"},
+                {name: "موقق", region: "منطقة حائل"},
+                {name: "رفحاء", region: "منطقة الحدود الشمالية"},
+                {name: "طريف", region: "منطقة الحدود الشمالية"},
+                {name: "عرعر", region: "منطقة الحدود الشمالية"},
+                {name: "العويقيلة", region: "منطقة الحدود الشمالية"},
+                {name: "أبو عريش", region: "منطقة جازان"},
+                {name: "بيش", region: "منطقة جازان"},
+                {name: "جازان", region: "منطقة جازان"},
+                {name: "الحرث", region: "منطقة جازان"},
+                {name: "الداير", region: "منطقة جازان"},
+                {name: "الدرب", region: "منطقة جازان"},
+                {name: "الريث", region: "منطقة جازان"},
+                {name: "صامطة", region: "منطقة جازان"},
+                {name: "صبيا", region: "منطقة جازان"},
+                {name: "ضمد", region: "منطقة جازان"},
+                {name: "العارضة", region: "منطقة جازان"},
+                {name: "العيدابي", region: "منطقة جازان"},
+                {name: "فرسان", region: "منطقة جازان"},
+                {name: "فيفا", region: "منطقة جازان"},
+                {name: "بدر الجنوب", region: "منطقة نجران"},
+                {name: "ثار", region: "منطقة نجران"},
+                {name: "حبونا", region: "منطقة نجران"},
+                {name: "خباش", region: "منطقة نجران"},
+                {name: "شرورة", region: "منطقة نجران"},
+                {name: "نجران", region: "منطقة نجران"},
+                {name: "يدمة", region: "منطقة نجران"},
+                {name: "الباحة", region: "منطقة الباحة"},
+                {name: "بلجرشي", region: "منطقة الباحة"},
+                {name: "الحجرة", region: "منطقة الباحة"},
+                {name: "العقيق", region: "منطقة الباحة"},
+                {name: "غامد الزناد", region: "منطقة الباحة"},
+                {name: "قلوة", region: "منطقة الباحة"},
+                {name: "القرى", region: "منطقة الباحة"},
+                {name: "المخواة", region: "منطقة الباحة"},
+                {name: "المندق", region: "منطقة الباحة"},
+                {name: "دومة الجندل", region: "منطقة الجوف"},
+                {name: "سكاكا", region: "منطقة الجوف"},
+                {name: "طبرجل", region: "منطقة الجوف"},
+                {name: "القريات", region: "منطقة الجوف"}
+            ];
+
+            const inp = document.getElementById("clientArea");
+            let currentFocus;
+
+            inp.addEventListener("input", function(e) {
+                let val = this.value;
+                closeAllLists();
+                if (!val) { return false;}
+                currentFocus = -1;
+
+                const container = this.parentNode;
+                const listDiv = document.createElement("DIV");
+                listDiv.setAttribute("id", this.id + "autocomplete-list");
+                listDiv.setAttribute("class", "autocomplete-items");
+                container.appendChild(listDiv);
+
+                const matches = cities.filter(city => city.name.startsWith(val));
+                
+                matches.forEach((city, index) => {
+                    const itemDiv = document.createElement("DIV");
+                    itemDiv.innerHTML = `<strong>${city.name}</strong><small>${city.region}</small>`;
+                    itemDiv.innerHTML += "<input type='hidden' value='" + city.name + "'>";
+                    
+                    itemDiv.addEventListener("click", function(e) {
+                        inp.value = this.getElementsByTagName("input")[0].value;
+                        closeAllLists();
+                    });
+                    
+                    listDiv.appendChild(itemDiv);
+                });
+            });
+
+            inp.addEventListener("keydown", function(e) {
+                let x = document.getElementById(this.id + "autocomplete-list");
+                if (x) x = x.getElementsByTagName("div");
+                if (e.keyCode == 40) {
+                    currentFocus++;
+                    addActive(x);
+                } else if (e.keyCode == 38) {
+                    currentFocus--;
+                    addActive(x);
+                } else if (e.keyCode == 13) {
+                    e.preventDefault();
+                    if (currentFocus > -1) {
+                        if (x) x[currentFocus].click();
+                    }
+                }
+            });
+
+            function addActive(x) {
+                if (!x) return false;
+                removeActive(x);
+                if (currentFocus >= x.length) currentFocus = 0;
+                if (currentFocus < 0) currentFocus = (x.length - 1);
+                x[currentFocus].classList.add("autocomplete-active");
+            }
+
+            function removeActive(x) {
+                for (let i = 0; i < x.length; i++) {
+                    x[i].classList.remove("autocomplete-active");
+                }
+            }
+
+            function closeAllLists(elmnt) {
+                const x = document.getElementsByClassName("autocomplete-items");
+                for (let i = 0; i < x.length; i++) {
+                    if (elmnt != x[i] && elmnt != inp) {
+                        x[i].parentNode.removeChild(x[i]);
+                    }
+                }
+            }
+
+            document.addEventListener("click", function (e) {
+                closeAllLists(e.target);
+            });
+        });
+
+        // ============================================================
+        // Request Property (RP) Functions
+        // ============================================================
+
+        function resetPropertyPageRP() {
+            const userTypeSelection = document.getElementById('rp_userTypeSelection');
+            const propertyFormContainer = document.getElementById('rp_propertyFormContainer');
+            const brokerRejectionMessage = document.getElementById('rp_brokerRejectionMessage');
+            const adLicenseField = document.getElementById('rp_adLicenseField');
+            const adLicenseInput = document.getElementById('rp_adLicense');
+
+            // Show user type selection
+            if (userTypeSelection) userTypeSelection.style.display = 'block';
+
+            // Hide form and messages
+            if (propertyFormContainer) propertyFormContainer.style.display = 'none';
+            if (brokerRejectionMessage) brokerRejectionMessage.style.display = 'none';
+            if (adLicenseField) adLicenseField.style.display = 'none';
+            if (adLicenseInput) adLicenseInput.required = false;
+
+            // Reset radio buttons
+            const radioButtons = document.querySelectorAll('input[name="rp_userType"]');
+            radioButtons.forEach(radio => radio.checked = false);
+        }
+
+        function selectUserTypeRP(type) {
+            const userTypeSelection = document.getElementById('rp_userTypeSelection');
+            const propertyFormContainer = document.getElementById('rp_propertyFormContainer');
+            const brokerRejectionMessage = document.getElementById('rp_brokerRejectionMessage');
+            const adLicenseField = document.getElementById('rp_adLicenseField');
+            const adLicenseInput = document.getElementById('rp_adLicense');
+            const evaluationField = document.getElementById('rp_evaluationField');
+            const ownerPhoneLabel = document.getElementById('rp_ownerPhoneLabel');
+
+            // Hide all first
+            propertyFormContainer.style.display = 'none';
+            brokerRejectionMessage.style.display = 'none';
+            if (adLicenseField) adLicenseField.style.display = 'none';
+            if (adLicenseInput) adLicenseInput.required = false;
+            if (evaluationField) evaluationField.style.display = 'block';
+
+            if (type === 'owner') {
+                userTypeSelection.style.display = 'none';
+                propertyFormContainer.style.display = 'block';
+                if (evaluationField) evaluationField.style.display = 'block';
+                if (ownerPhoneLabel) ownerPhoneLabel.textContent = 'رقم التواصل *';
+            } else if (type === 'broker-with-contract') {
+                userTypeSelection.style.display = 'none';
+                propertyFormContainer.style.display = 'block';
+                if (adLicenseField) {
+                    adLicenseField.style.display = 'block';
+                    if (adLicenseInput) adLicenseInput.required = true;
+                }
+                if (evaluationField) evaluationField.style.display = 'none';
+                if (ownerPhoneLabel) ownerPhoneLabel.textContent = 'رقم التواصل *';
+            } else if (type === 'trader') {
+                userTypeSelection.style.display = 'none';
+                propertyFormContainer.style.display = 'block';
+                if (evaluationField) evaluationField.style.display = 'block';
+                if (ownerPhoneLabel) ownerPhoneLabel.textContent = 'رقم التواصل *';
+            } else if (type === 'broker-no-contract') {
+                userTypeSelection.style.display = 'none';
+                brokerRejectionMessage.style.display = 'block';
+            }
+        }
+
+        function selectFeeTypeRP(type) {
+            const commissionField = document.getElementById('rp_commissionField');
+            const brokerFeeField = document.getElementById('rp_brokerFeeField');
+            const commissionSelect = document.getElementById('rp_commission');
+            const brokerFeeSelect = document.getElementById('rp_brokerFee');
+
+            commissionField.style.display = 'none';
+            brokerFeeField.style.display = 'none';
+            commissionSelect.required = false;
+            brokerFeeSelect.required = false;
+            commissionSelect.value = '';
+            brokerFeeSelect.value = '';
+
+            if (type === 'commission') {
+                commissionField.style.display = 'block';
+                commissionSelect.required = true;
+            } else if (type === 'brokerFee') {
+                brokerFeeField.style.display = 'block';
+                brokerFeeSelect.required = true;
+            }
+        }
+
+        function toggleEvaluationWarningRP(show) {
+            const warningDiv = document.getElementById('rp_evaluationWarning');
+            if (warningDiv) {
+                warningDiv.style.display = show ? 'block' : 'none';
+            }
+        }
+
+        function submitPropertyRP(event) {
+            event.preventDefault();
+            const requestNum = Math.floor(Math.random() * 10000) + 1000;
+            document.getElementById('rp_propertyRequestNum').textContent = requestNum;
+            const successMsg = document.getElementById('rp_propertySuccess');
+            successMsg.classList.add('show');
+            document.getElementById('rp_propertyForm').reset();
+            setTimeout(() => successMsg.classList.remove('show'), 8000);
+            return false;
+        }
+
+        // ============================================================
+        // Promo Prop (PP) Functions
+        // ============================================================
+
+        function resetPropertyPagePP() {
+            const userTypeSelection = document.getElementById('pp_userTypeSelection');
+            const propertyFormContainer = document.getElementById('pp_propertyFormContainer');
+            const brokerRejectionMessage = document.getElementById('pp_brokerRejectionMessage');
+            const adLicenseField = document.getElementById('pp_adLicenseField');
+            const adLicenseInput = document.getElementById('pp_adLicense');
+
+            // Show user type selection
+            if (userTypeSelection) userTypeSelection.style.display = 'block';
+
+            // Hide form and messages
+            if (propertyFormContainer) propertyFormContainer.style.display = 'none';
+            if (brokerRejectionMessage) brokerRejectionMessage.style.display = 'none';
+            if (adLicenseField) adLicenseField.style.display = 'none';
+            if (adLicenseInput) adLicenseInput.required = false;
+
+            // Reset radio buttons
+            const radioButtons = document.querySelectorAll('input[name="pp_userType"]');
+            radioButtons.forEach(radio => radio.checked = false);
+        }
+
+        function selectUserTypePP(type) {
+            const userTypeSelection = document.getElementById('pp_userTypeSelection');
+            const propertyFormContainer = document.getElementById('pp_propertyFormContainer');
+            const brokerRejectionMessage = document.getElementById('pp_brokerRejectionMessage');
+            const adLicenseField = document.getElementById('pp_adLicenseField');
+            const adLicenseInput = document.getElementById('pp_adLicense');
+            const evaluationField = document.getElementById('pp_evaluationField');
+            const ownerPhoneLabel = document.getElementById('pp_ownerPhoneLabel');
+
+            // Hide all first
+            propertyFormContainer.style.display = 'none';
+            brokerRejectionMessage.style.display = 'none';
+            if (adLicenseField) adLicenseField.style.display = 'none';
+            if (adLicenseInput) adLicenseInput.required = false;
+            if (evaluationField) evaluationField.style.display = 'block';
+
+            if (type === 'owner') {
+                userTypeSelection.style.display = 'none';
+                propertyFormContainer.style.display = 'block';
+                if (evaluationField) evaluationField.style.display = 'block';
+                if (ownerPhoneLabel) ownerPhoneLabel.textContent = 'رقم التواصل *';
+            } else if (type === 'broker-with-contract') {
+                userTypeSelection.style.display = 'none';
+                propertyFormContainer.style.display = 'block';
+                if (adLicenseField) {
+                    adLicenseField.style.display = 'block';
+                    if (adLicenseInput) adLicenseInput.required = true;
+                }
+                if (evaluationField) evaluationField.style.display = 'none';
+                if (ownerPhoneLabel) ownerPhoneLabel.textContent = 'رقم التواصل *';
+            } else if (type === 'trader') {
+                userTypeSelection.style.display = 'none';
+                propertyFormContainer.style.display = 'block';
+                if (evaluationField) evaluationField.style.display = 'block';
+                if (ownerPhoneLabel) ownerPhoneLabel.textContent = 'رقم التواصل *';
+            } else if (type === 'broker-no-contract') {
+                userTypeSelection.style.display = 'none';
+                brokerRejectionMessage.style.display = 'block';
+            }
+        }
+
+        function selectFeeTypePP(type) {
+            const commissionField = document.getElementById('pp_commissionField');
+            const brokerFeeField = document.getElementById('pp_brokerFeeField');
+            const commissionSelect = document.getElementById('pp_commission');
+            const brokerFeeSelect = document.getElementById('pp_brokerFee');
+
+            commissionField.style.display = 'none';
+            brokerFeeField.style.display = 'none';
+            commissionSelect.required = false;
+            brokerFeeSelect.required = false;
+            commissionSelect.value = '';
+            brokerFeeSelect.value = '';
+
+            if (type === 'commission') {
+                commissionField.style.display = 'block';
+                commissionSelect.required = true;
+            } else if (type === 'brokerFee') {
+                brokerFeeField.style.display = 'block';
+                brokerFeeSelect.required = true;
+            }
+        }
+
+        function toggleEvaluationWarningPP(show) {
+            const warningDiv = document.getElementById('pp_evaluationWarning');
+            if (warningDiv) {
+                warningDiv.style.display = show ? 'block' : 'none';
+            }
+        }
+
+        function submitPropertyPP(event) {
+            event.preventDefault();
+            const requestNum = Math.floor(Math.random() * 10000) + 1000;
+            document.getElementById('pp_propertyRequestNum').textContent = requestNum;
+            const successMsg = document.getElementById('pp_propertySuccess');
+            successMsg.classList.add('show');
+            document.getElementById('pp_propertyForm').reset();
+            setTimeout(() => successMsg.classList.remove('show'), 8000);
+            return false;
+        }
+    console.log("Current active page:", document.querySelector('.page.active')?.id);
+    console.log("Trying to show page:", pageId);
+    </script>
+    </div> <!-- End website-content -->
+</body>
+</html>
